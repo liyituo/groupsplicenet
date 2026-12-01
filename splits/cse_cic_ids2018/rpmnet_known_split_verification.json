@@ -1,0 +1,9 @@
+{
+  "matched": true,
+  "preprocessor_matches": true,
+  "feature_hash": "22325ade9b1f8ef92fd3a3e266a894fd210b416efba9c9e0969de473d3321933",
+  "train_count": 10582682,
+  "val_count": 2275491,
+  "train_row_ids_sha256": "33a651c00e815e796276bfa99330796ee3bdcb9de87261b92d2661ae4e8761bc",
+  "val_row_ids_sha256": "27364612dd45e34f6d2d559aad2d71779db70dccdfab67f2e90f8339d1a2404e"
+}

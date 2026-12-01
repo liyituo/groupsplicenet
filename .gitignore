@@ -1,0 +1,27 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Raw third-party datasets & large temporary caches
+data/raw/
+data/cicids2017/
+data/insdn/
+*.csv
+*.zip
+*.tar.gz
+*.npy
+
+# Large Release v1.0.0 weight bundles (downloaded via scripts/download_release_weights.py)
+weights/baselines/seed_42/freeze_bundle.pt
+weights/sota/efc_seed42_frozen/freeze_bundle.pkl
+weights/sota/efc_seed42_frozen/freeze_bundle.pkl.gz
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db

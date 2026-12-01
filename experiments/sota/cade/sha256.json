@@ -1,0 +1,93 @@
+{
+  "record_status": "official",
+  "method": "CADE",
+  "archived_at": "2026-11-20 20:42:35",
+  "source": "/root/autodl-tmp/PGE-ProtoNet/LW4/sota/CADE_20261120/seed_42_cae250",
+  "deprecated_source": "/root/autodl-tmp/PGE-ProtoNet/LW4/sota/CADE_20261120/seed_42_cae50_废弃",
+  "files": [
+    {
+      "path": "results/known_split_verification.json",
+      "bytes": 438,
+      "mtime": "2026-11-20 18:46:33",
+      "sha256": "1ca5179d1e6abf9a6e0c45e16d909fd24bbfc9dab8f2cd7f7877f6b8df9b1928"
+    },
+    {
+      "path": "results/protocol_frozen.json",
+      "bytes": 470873,
+      "mtime": "2026-11-20 18:46:33",
+      "sha256": "d9a6fed8c699a7b916655479882f69f23bf85bd451697421cbb2c2784b3b736e"
+    },
+    {
+      "path": "weights/best_mlp.pt",
+      "bytes": 12037,
+      "mtime": "2026-11-20 18:47:23",
+      "sha256": "5f315c8f6e48d387c5d6c540fa192f0a9d060c14bc71695ee4e2d3785f3892ca"
+    },
+    {
+      "path": "results/mlp_history.json",
+      "bytes": 5217,
+      "mtime": "2026-11-20 18:48:33",
+      "sha256": "70253460dc0d3eff37222660ba53de5112a3e53abe1868adbed41d7311d99f81"
+    },
+    {
+      "path": "weights/best_cae.pt",
+      "bytes": 64715,
+      "mtime": "2026-11-20 19:24:54",
+      "sha256": "b4f8bbc2c4f5037ffa067817df629306efbe48edbc5ac520714beef9ca7c6075"
+    },
+    {
+      "path": "results/cae_history.json",
+      "bytes": 43327,
+      "mtime": "2026-11-20 19:28:56",
+      "sha256": "f720ddec60e45e3b1c291598ae753c70979480b2bcc446646cf94130708d8449"
+    },
+    {
+      "path": "weights/freeze_bundle.pt",
+      "bytes": 253615,
+      "mtime": "2026-11-20 19:29:00",
+      "sha256": "d53062fb9621b569f77c8e3547060c9cc6a08b2130c68ae0ede4e8860198d927"
+    },
+    {
+      "path": "results/test_split_verification.json",
+      "bytes": 220,
+      "mtime": "2026-11-20 19:36:21",
+      "sha256": "17584d069545181e3e6b464f80f569fdc3a2f6812c272f4eac24a17a92ec1eed"
+    },
+    {
+      "path": "results/mask_distance_mm1_0.001.npz",
+      "bytes": 14926,
+      "mtime": "2026-11-20 20:02:50",
+      "sha256": "6b8b62614aecec985bd641fb90158ddda6d33276d2d1778fc0a22419c84132f8"
+    },
+    {
+      "path": "results/explanation_evaluation.json",
+      "bytes": 1294,
+      "mtime": "2026-11-20 20:02:50",
+      "sha256": "8a80405e405845bead17e85fe73548bf900681ce97ff54f47d64bf8ff6d85c4c"
+    },
+    {
+      "path": "results/test_scores.npz",
+      "bytes": 17044239,
+      "mtime": "2026-11-20 20:02:52",
+      "sha256": "e654ab9714e2339ba84ee127a09251afd7687f74de06bac97896946ede5b4a8e"
+    },
+    {
+      "path": "results/metrics.json",
+      "bytes": 7587,
+      "mtime": "2026-11-20 20:02:55",
+      "sha256": "748f8b1f20b71d450fb59663b11ed8645434f8caf5a1f622b5e8bdf339b26674"
+    },
+    {
+      "path": "code/train_cade_lw4_strict.py",
+      "bytes": 43466,
+      "mtime": "2026-11-20 18:57:47",
+      "sha256": "d3b27b53a309a0f117bc55fa029f103287447e8cd2c759400ec4dd7c31340290"
+    },
+    {
+      "path": "logs/cade_cae250.log",
+      "bytes": 27156,
+      "mtime": "2026-11-20 20:02:55",
+      "sha256": "3c1bcef525ea9ebe2d1229d1f64ad392ea45b8f991bfccb6ea106ec6391b1d3f"
+    }
+  ]
+}

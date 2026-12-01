@@ -1,0 +1,1388 @@
+{
+  "experiment_code": "BC8_EFC",
+  "source_bundle": "/root/autodl-tmp/PGE-ProtoNet/LW4/sota/EFC_20261120/seed_42_frozen/freeze_bundle.pkl",
+  "zero_weight_updates": true,
+  "zero_unknown_calibration": true,
+  "insdn": {
+    "split": {
+      "cal_known": 119238,
+      "cal_benign": 35003,
+      "test_known": 126149,
+      "test_benign": 33421,
+      "unknown_test": 98502,
+      "per_known_cal": {
+        "Normal": 35003,
+        "DoS": 35445,
+        "DDoS": 48450,
+        "BFA": 340
+      },
+      "per_known_test": {
+        "Normal": 33421,
+        "DoS": 18171,
+        "DDoS": 73492,
+        "BFA": 1065
+      },
+      "per_unknown_test": {
+        "Probe": 98129,
+        "Web-Attack": 192,
+        "BOTNET": 164,
+        "U2R": 17
+      }
+    },
+    "regimes": {
+      "0_static_zero_shot": {
+        "EFC": {
+          "coarse_known_acc": 0.2649327382698238,
+          "overall": {
+            "n_known": 126149,
+            "n_unknown": 98502,
+            "auroc": 0.665481233228293,
+            "aupr_unknown": 0.6179014910557324,
+            "unknown_detection_rate": 0.3675965970234107,
+            "known_rejection_rate": 0.2932405330204758,
+            "threshold": 2076.576354722678
+          },
+          "macro_auroc": 0.6131739450376223,
+          "macro_detection_rate": 0.5839544598181985,
+          "per_unknown_class": {
+            "BOTNET": {
+              "n_known": 126149,
+              "n_unknown": 164,
+              "auroc": 0.460284431360592,
+              "aupr_unknown": 0.0019585116012996286,
+              "unknown_detection_rate": 0.5,
+              "known_rejection_rate": 0.2932405330204758,
+              "threshold": 2076.576354722678
+            },
+            "Probe": {
+              "n_known": 126149,
+              "n_unknown": 98129,
+              "auroc": 0.6662004601605315,
+              "aupr_unknown": 0.6175335401792434,
+              "unknown_detection_rate": 0.36706783927279396,
+              "known_rejection_rate": 0.2932405330204758,
+              "threshold": 2076.576354722678
+            },
+            "U2R": {
+              "n_known": 126149,
+              "n_unknown": 17,
+              "auroc": 0.8712666114254246,
+              "aupr_unknown": 0.0007271116528288177,
+              "unknown_detection_rate": 1.0,
+              "known_rejection_rate": 0.2932405330204758,
+              "threshold": 2076.576354722678
+            },
+            "Web-Attack": {
+              "n_known": 126149,
+              "n_unknown": 192,
+              "auroc": 0.4549442772039413,
+              "aupr_unknown": 0.002047420292634548,
+              "unknown_detection_rate": 0.46875,
+              "known_rejection_rate": 0.2932405330204758,
+              "threshold": 2076.576354722678
+            }
+          },
+          "benign_only_eval": {
+            "overall": {
+              "n_known": 33421,
+              "n_unknown": 98502,
+              "auroc": 0.39690975498646386,
+              "aupr_unknown": 0.7453627077993403,
+              "unknown_detection_rate": 0.3675965970234107,
+              "known_rejection_rate": 0.7527303192603453,
+              "threshold": 2076.576354722678
+            },
+            "macro_auroc": 0.47182000361705756,
+            "macro_detection_rate": 0.5839544598181985,
+            "per_unknown_class": {
+              "BOTNET": {
+                "n_known": 33421,
+                "n_unknown": 164,
+                "auroc": 0.40939627560004993,
+                "aupr_unknown": 0.004889403663241321,
+                "unknown_detection_rate": 0.5,
+                "known_rejection_rate": 0.7527303192603453,
+                "threshold": 2076.576354722678
+              },
+              "Probe": {
+                "n_known": 33421,
+                "n_unknown": 98129,
+                "auroc": 0.39686424660342495,
+                "aupr_unknown": 0.7447589049979033,
+                "unknown_detection_rate": 0.36706783927279396,
+                "known_rejection_rate": 0.7527303192603453,
+                "threshold": 2076.576354722678
+              },
+              "U2R": {
+                "n_known": 33421,
+                "n_unknown": 17,
+                "auroc": 0.6981925770517656,
+                "aupr_unknown": 0.0012945704178637,
+                "unknown_detection_rate": 1.0,
+                "known_rejection_rate": 0.7527303192603453,
+                "threshold": 2076.576354722678
+              },
+              "Web-Attack": {
+                "n_known": 33421,
+                "n_unknown": 192,
+                "auroc": 0.38282691521298984,
+                "aupr_unknown": 0.00496530980229182,
+                "unknown_detection_rate": 0.46875,
+                "known_rejection_rate": 0.7527303192603453,
+                "threshold": 2076.576354722678
+              }
+            }
+          }
+        }
+      },
+      "1_post_encoder_recal_2018pp": {
+        "EFC": {
+          "coarse_known_acc": 0.2649327382698238,
+          "overall": {
+            "n_known": 126149,
+            "n_unknown": 98502,
+            "auroc": 0.665481233228293,
+            "aupr_unknown": 0.6179014910557324,
+            "unknown_detection_rate": 0.19080830846074193,
+            "known_rejection_rate": 0.04118146001950075,
+            "threshold": 2270.067838875375
+          },
+          "macro_auroc": 0.6131739450376223,
+          "macro_detection_rate": 0.1239991431472058,
+          "per_unknown_class": {
+            "BOTNET": {
+              "n_known": 126149,
+              "n_unknown": 164,
+              "auroc": 0.460284431360592,
+              "aupr_unknown": 0.0019585116012996286,
+              "unknown_detection_rate": 0.0,
+              "known_rejection_rate": 0.04118146001950075,
+              "threshold": 2270.067838875375
+            },
+            "Probe": {
+              "n_known": 126149,
+              "n_unknown": 98129,
+              "auroc": 0.6662004601605315,
+              "aupr_unknown": 0.6175335401792434,
+              "unknown_detection_rate": 0.19146225886333296,
+              "known_rejection_rate": 0.04118146001950075,
+              "threshold": 2270.067838875375
+            },
+            "U2R": {
+              "n_known": 126149,
+              "n_unknown": 17,
+              "auroc": 0.8712666114254246,
+              "aupr_unknown": 0.0007271116528288177,
+              "unknown_detection_rate": 0.29411764705882354,
+              "known_rejection_rate": 0.04118146001950075,
+              "threshold": 2270.067838875375
+            },
+            "Web-Attack": {
+              "n_known": 126149,
+              "n_unknown": 192,
+              "auroc": 0.4549442772039413,
+              "aupr_unknown": 0.002047420292634548,
+              "unknown_detection_rate": 0.010416666666666666,
+              "known_rejection_rate": 0.04118146001950075,
+              "threshold": 2270.067838875375
+            }
+          }
+        },
+        "EFC (Self-Routed Refit)": {
+          "updated_classes": {
+            "0": 119238
+          },
+          "coarse_known_acc": 0.26490102973467883,
+          "overall": {
+            "n_known": 126149,
+            "n_unknown": 98502,
+            "auroc": 0.694426789600537,
+            "aupr_unknown": 0.6030560286426205,
+            "unknown_detection_rate": 0.23643174757872937,
+            "known_rejection_rate": 0.056710715106738856,
+            "threshold": 2235.1249292500743
+          },
+          "macro_auroc": 0.8520138551117229,
+          "macro_detection_rate": 0.42000967442369935,
+          "per_unknown_class": {
+            "BOTNET": {
+              "n_known": 126149,
+              "n_unknown": 164,
+              "auroc": 0.9153067201406622,
+              "aupr_unknown": 0.008012835707683009,
+              "unknown_detection_rate": 0.4817073170731707,
+              "known_rejection_rate": 0.056710715106738856,
+              "threshold": 2235.1249292500743
+            },
+            "Probe": {
+              "n_known": 126149,
+              "n_unknown": 98129,
+              "auroc": 0.6937536218905554,
+              "aupr_unknown": 0.6016870451920252,
+              "unknown_detection_rate": 0.2363215767000581,
+              "known_rejection_rate": 0.056710715106738856,
+              "threshold": 2235.1249292500743
+            },
+            "U2R": {
+              "n_known": 126149,
+              "n_unknown": 17,
+              "auroc": 0.973936516714828,
+              "aupr_unknown": 0.004800029707302753,
+              "unknown_detection_rate": 0.9411764705882353,
+              "known_rejection_rate": 0.056710715106738856,
+              "threshold": 2235.1249292500743
+            },
+            "Web-Attack": {
+              "n_known": 126149,
+              "n_unknown": 192,
+              "auroc": 0.8250585617008459,
+              "aupr_unknown": 0.004065716515353653,
+              "unknown_detection_rate": 0.020833333333333332,
+              "known_rejection_rate": 0.056710715106738856,
+              "threshold": 2235.1249292500743
+            }
+          }
+        }
+      },
+      "1b_unsupervised_benign_only_vs_unknown": {
+        "EFC": {
+          "overall": {
+            "n_known": 33421,
+            "n_unknown": 98502,
+            "auroc": 0.39690975498646386,
+            "aupr_unknown": 0.7453627077993403,
+            "unknown_detection_rate": 0.18195569633103897,
+            "known_rejection_rate": 0.051763861045450464,
+            "threshold": 2301.668769228635
+          },
+          "macro_auroc": 0.47182000361705756,
+          "macro_detection_rate": 0.07506850226562514,
+          "per_unknown_class": {
+            "BOTNET": {
+              "n_known": 33421,
+              "n_unknown": 164,
+              "auroc": 0.40939627560004993,
+              "aupr_unknown": 0.004889403663241321,
+              "unknown_detection_rate": 0.0,
+              "known_rejection_rate": 0.051763861045450464,
+              "threshold": 2301.668769228635
+            },
+            "Probe": {
+              "n_known": 33421,
+              "n_unknown": 98129,
+              "auroc": 0.39686424660342495,
+              "aupr_unknown": 0.7447589049979033,
+              "unknown_detection_rate": 0.18262695023897116,
+              "known_rejection_rate": 0.051763861045450464,
+              "threshold": 2301.668769228635
+            },
+            "U2R": {
+              "n_known": 33421,
+              "n_unknown": 17,
+              "auroc": 0.6981925770517656,
+              "aupr_unknown": 0.0012945704178637,
+              "unknown_detection_rate": 0.11764705882352941,
+              "known_rejection_rate": 0.051763861045450464,
+              "threshold": 2301.668769228635
+            },
+            "Web-Attack": {
+              "n_known": 33421,
+              "n_unknown": 192,
+              "auroc": 0.38282691521298984,
+              "aupr_unknown": 0.00496530980229182,
+              "unknown_detection_rate": 0.0,
+              "known_rejection_rate": 0.051763861045450464,
+              "threshold": 2301.668769228635
+            }
+          },
+          "all_known_eval": {
+            "overall": {
+              "n_known": 126149,
+              "n_unknown": 98502,
+              "auroc": 0.665481233228293,
+              "aupr_unknown": 0.6179014910557324,
+              "unknown_detection_rate": 0.18195569633103897,
+              "known_rejection_rate": 0.021902670651372583,
+              "threshold": 2301.668769228635
+            },
+            "macro_auroc": 0.6131739450376223,
+            "macro_detection_rate": 0.07506850226562514,
+            "per_unknown_class": {
+              "BOTNET": {
+                "n_known": 126149,
+                "n_unknown": 164,
+                "auroc": 0.460284431360592,
+                "aupr_unknown": 0.0019585116012996286,
+                "unknown_detection_rate": 0.0,
+                "known_rejection_rate": 0.021902670651372583,
+                "threshold": 2301.668769228635
+              },
+              "Probe": {
+                "n_known": 126149,
+                "n_unknown": 98129,
+                "auroc": 0.6662004601605315,
+                "aupr_unknown": 0.6175335401792434,
+                "unknown_detection_rate": 0.18262695023897116,
+                "known_rejection_rate": 0.021902670651372583,
+                "threshold": 2301.668769228635
+              },
+              "U2R": {
+                "n_known": 126149,
+                "n_unknown": 17,
+                "auroc": 0.8712666114254246,
+                "aupr_unknown": 0.0007271116528288177,
+                "unknown_detection_rate": 0.11764705882352941,
+                "known_rejection_rate": 0.021902670651372583,
+                "threshold": 2301.668769228635
+              },
+              "Web-Attack": {
+                "n_known": 126149,
+                "n_unknown": 192,
+                "auroc": 0.4549442772039413,
+                "aupr_unknown": 0.002047420292634548,
+                "unknown_detection_rate": 0.0,
+                "known_rejection_rate": 0.021902670651372583,
+                "threshold": 2301.668769228635
+              }
+            }
+          }
+        },
+        "EFC (Benign Refit)": {
+          "overall": {
+            "n_known": 33421,
+            "n_unknown": 98502,
+            "auroc": 0.7062094195463834,
+            "aupr_unknown": 0.8684073532658636,
+            "unknown_detection_rate": 0.26643113845404154,
+            "known_rejection_rate": 0.06262529547290625,
+            "threshold": 2057.9061049712764
+          },
+          "macro_auroc": 0.8545213287676963,
+          "macro_detection_rate": 0.4948897120329702,
+          "per_unknown_class": {
+            "BOTNET": {
+              "n_known": 33421,
+              "n_unknown": 164,
+              "auroc": 0.9176937824253919,
+              "aupr_unknown": 0.045602677890263794,
+              "unknown_detection_rate": 0.5,
+              "known_rejection_rate": 0.06262529547290625,
+              "threshold": 2057.9061049712764
+            },
+            "Probe": {
+              "n_known": 33421,
+              "n_unknown": 98129,
+              "auroc": 0.7056116199921421,
+              "aupr_unknown": 0.867703601240833,
+              "unknown_detection_rate": 0.26601718146521414,
+              "known_rejection_rate": 0.06262529547290625,
+              "threshold": 2057.9061049712764
+            },
+            "U2R": {
+              "n_known": 33421,
+              "n_unknown": 17,
+              "auroc": 0.9886967862756245,
+              "aupr_unknown": 0.08705474260496428,
+              "unknown_detection_rate": 1.0,
+              "known_rejection_rate": 0.06262529547290625,
+              "threshold": 2057.9061049712764
+            },
+            "Web-Attack": {
+              "n_known": 33421,
+              "n_unknown": 192,
+              "auroc": 0.8060831263776268,
+              "aupr_unknown": 0.016111657356541575,
+              "unknown_detection_rate": 0.21354166666666666,
+              "known_rejection_rate": 0.06262529547290625,
+              "threshold": 2057.9061049712764
+            }
+          },
+          "all_known_eval": {
+            "overall": {
+              "n_known": 126149,
+              "n_unknown": 98502,
+              "auroc": 0.4478800760467709,
+              "aupr_unknown": 0.5084103410065728,
+              "unknown_detection_rate": 0.26643113845404154,
+              "known_rejection_rate": 0.1022520987086699,
+              "threshold": 2057.9061049712764
+            },
+            "macro_auroc": 0.6874650959574597,
+            "macro_detection_rate": 0.4948897120329702,
+            "per_unknown_class": {
+              "BOTNET": {
+                "n_known": 126149,
+                "n_unknown": 164,
+                "auroc": 0.7812330521263182,
+                "aupr_unknown": 0.005765174826406538,
+                "unknown_detection_rate": 0.5,
+                "known_rejection_rate": 0.1022520987086699,
+                "threshold": 2057.9061049712764
+              },
+              "Probe": {
+                "n_known": 126149,
+                "n_unknown": 98129,
+                "auroc": 0.4470362539976361,
+                "aupr_unknown": 0.507189746301749,
+                "unknown_detection_rate": 0.26601718146521414,
+                "known_rejection_rate": 0.1022520987086699,
+                "threshold": 2057.9061049712764
+              },
+              "U2R": {
+                "n_known": 126149,
+                "n_unknown": 17,
+                "auroc": 0.9737430013900463,
+                "aupr_unknown": 0.0034643358308574603,
+                "unknown_detection_rate": 1.0,
+                "known_rejection_rate": 0.1022520987086699,
+                "threshold": 2057.9061049712764
+              },
+              "Web-Attack": {
+                "n_known": 126149,
+                "n_unknown": 192,
+                "auroc": 0.5478480763158381,
+                "aupr_unknown": 0.0024403919367028386,
+                "unknown_detection_rate": 0.21354166666666666,
+                "known_rejection_rate": 0.1022520987086699,
+                "threshold": 2057.9061049712764
+              }
+            }
+          }
+        }
+      },
+      "2_target_pp_and_recal": {
+        "EFC": {
+          "coarse_known_acc": 0.2649327382698238,
+          "overall": {
+            "n_known": 126149,
+            "n_unknown": 98502,
+            "auroc": 0.6145523981055729,
+            "aupr_unknown": 0.5040488204034326,
+            "unknown_detection_rate": 0.0007614058597794969,
+            "known_rejection_rate": 0.04189490206026207,
+            "threshold": 2456.538562077787
+          },
+          "macro_auroc": 0.6687306857448231,
+          "macro_detection_rate": 0.00019107501350263428,
+          "per_unknown_class": {
+            "BOTNET": {
+              "n_known": 126149,
+              "n_unknown": 164,
+              "auroc": 0.7222126167487962,
+              "aupr_unknown": 0.0026544604279724335,
+              "unknown_detection_rate": 0.0,
+              "known_rejection_rate": 0.04189490206026207,
+              "threshold": 2456.538562077787
+            },
+            "Probe": {
+              "n_known": 126149,
+              "n_unknown": 98129,
+              "auroc": 0.6145945102179813,
+              "aupr_unknown": 0.503268996333239,
+              "unknown_detection_rate": 0.0007643000540105371,
+              "known_rejection_rate": 0.04189490206026207,
+              "threshold": 2456.538562077787
+            },
+            "U2R": {
+              "n_known": 126149,
+              "n_unknown": 17,
+              "auroc": 0.8586596708933834,
+              "aupr_unknown": 0.0005006884878504563,
+              "unknown_detection_rate": 0.0,
+              "known_rejection_rate": 0.04189490206026207,
+              "threshold": 2456.538562077787
+            },
+            "Web-Attack": {
+              "n_known": 126149,
+              "n_unknown": 192,
+              "auroc": 0.4794559451191316,
+              "aupr_unknown": 0.0015954572546467663,
+              "unknown_detection_rate": 0.0,
+              "known_rejection_rate": 0.04189490206026207,
+              "threshold": 2456.538562077787
+            }
+          }
+        },
+        "EFC (Target Refit)": {
+          "coarse_known_acc": 0.8828607440407772,
+          "overall": {
+            "n_known": 126149,
+            "n_unknown": 98502,
+            "auroc": 0.5774985056774988,
+            "aupr_unknown": 0.6327675462343167,
+            "unknown_detection_rate": 0.4720411768288969,
+            "known_rejection_rate": 0.6291607543460511,
+            "threshold": 1454.161683433038
+          },
+          "macro_auroc": 0.6816749706400966,
+          "macro_detection_rate": 0.5750773933419275,
+          "per_unknown_class": {
+            "BOTNET": {
+              "n_known": 126149,
+              "n_unknown": 164,
+              "auroc": 0.6597845772391882,
+              "aupr_unknown": 0.03176655553446349,
+              "unknown_detection_rate": 0.5,
+              "known_rejection_rate": 0.6291607543460511,
+              "threshold": 1454.161683433038
+            },
+            "Probe": {
+              "n_known": 126149,
+              "n_unknown": 98129,
+              "auroc": 0.5774268195121668,
+              "aupr_unknown": 0.6320487111814949,
+              "unknown_detection_rate": 0.47218457336770986,
+              "known_rejection_rate": 0.6291607543460511,
+              "threshold": 1454.161683433038
+            },
+            "U2R": {
+              "n_known": 126149,
+              "n_unknown": 17,
+              "auroc": 0.9814001463255636,
+              "aupr_unknown": 0.005803032066878292,
+              "unknown_detection_rate": 1.0,
+              "known_rejection_rate": 0.6291607543460511,
+              "threshold": 1454.161683433038
+            },
+            "Web-Attack": {
+              "n_known": 126149,
+              "n_unknown": 192,
+              "auroc": 0.508088339483468,
+              "aupr_unknown": 0.0041221771332289265,
+              "unknown_detection_rate": 0.328125,
+              "known_rejection_rate": 0.6291607543460511,
+              "threshold": 1454.161683433038
+            }
+          }
+        }
+      }
+    }
+  },
+  "cicids2017": {
+    "split": {
+      "val_known": 399452,
+      "test_known": 399464,
+      "primary_unknown": 4161,
+      "extra_unknown": 164758
+    },
+    "regimes": {
+      "0_static_zero_shot": {
+        "EFC": {
+          "accuracy_pre": 0.8527927422746481,
+          "macro_f1_present_pre": 0.16561176550729861,
+          "macro_f1_present_post": 0.14843063278052798,
+          "macro_f1_all8_pre": 0.1449102948188863,
+          "macro_f1_all8_post": 0.12987680368296198,
+          "primary": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 4161,
+              "auroc": 0.3687093769818825,
+              "aupr_unknown": 0.008212261403823692,
+              "unknown_detection_rate": 0.22710886806056235,
+              "known_rejection_rate": 0.311907956661927,
+              "threshold": 2076.576354722678
+            },
+            "macro_auroc": 0.47084043897540867,
+            "macro_detection_rate": 0.3570983672155447,
+            "per_unknown_class": {
+              "Bot": {
+                "n_known": 399464,
+                "n_unknown": 1966,
+                "auroc": 0.4330513919934502,
+                "aupr_unknown": 0.00463359505765357,
+                "unknown_detection_rate": 0.37538148524923703,
+                "known_rejection_rate": 0.311907956661927,
+                "threshold": 2076.576354722678
+              },
+              "Infiltration": {
+                "n_known": 399464,
+                "n_unknown": 36,
+                "auroc": 0.8637916127054699,
+                "aupr_unknown": 0.0006126003614519952,
+                "unknown_detection_rate": 0.9166666666666666,
+                "known_rejection_rate": 0.311907956661927,
+                "threshold": 2076.576354722678
+              },
+              "Web Attack-Brute Force": {
+                "n_known": 399464,
+                "n_unknown": 1507,
+                "auroc": 0.31498708435195666,
+                "aupr_unknown": 0.0032238025648313163,
+                "unknown_detection_rate": 0.099535500995355,
+                "known_rejection_rate": 0.311907956661927,
+                "threshold": 2076.576354722678
+              },
+              "Web Attack-XSS": {
+                "n_known": 399464,
+                "n_unknown": 652,
+                "auroc": 0.27153166685075786,
+                "aupr_unknown": 0.001390589088148002,
+                "unknown_detection_rate": 0.03680981595092025,
+                "known_rejection_rate": 0.311907956661927,
+                "threshold": 2076.576354722678
+              }
+            }
+          },
+          "primary_benign_only_eval": {
+            "overall": {
+              "n_known": 340956,
+              "n_unknown": 4161,
+              "auroc": 0.38608531958512327,
+              "aupr_unknown": 0.010499934317328163,
+              "unknown_detection_rate": 0.22710886806056235,
+              "known_rejection_rate": 0.24730463754853999,
+              "threshold": 2076.576354722678
+            },
+            "macro_auroc": 0.4883430909614946,
+            "macro_detection_rate": 0.3570983672155447,
+            "per_unknown_class": {
+              "Bot": {
+                "n_known": 340956,
+                "n_unknown": 1966,
+                "auroc": 0.458831893351346,
+                "aupr_unknown": 0.0064304725927351696,
+                "unknown_detection_rate": 0.37538148524923703,
+                "known_rejection_rate": 0.24730463754853999,
+                "threshold": 2076.576354722678
+              },
+              "Infiltration": {
+                "n_known": 340956,
+                "n_unknown": 36,
+                "auroc": 0.8884558336624732,
+                "aupr_unknown": 0.0009955194408479415,
+                "unknown_detection_rate": 0.9166666666666666,
+                "known_rejection_rate": 0.24730463754853999,
+                "threshold": 2076.576354722678
+              },
+              "Web Attack-Brute Force": {
+                "n_known": 340956,
+                "n_unknown": 1507,
+                "auroc": 0.32431101665325696,
+                "aupr_unknown": 0.003972358125324278,
+                "unknown_detection_rate": 0.099535500995355,
+                "known_rejection_rate": 0.24730463754853999,
+                "threshold": 2076.576354722678
+              },
+              "Web Attack-XSS": {
+                "n_known": 340956,
+                "n_unknown": 652,
+                "auroc": 0.2817736201789023,
+                "aupr_unknown": 0.0016498875136787316,
+                "unknown_detection_rate": 0.03680981595092025,
+                "known_rejection_rate": 0.24730463754853999,
+                "threshold": 2076.576354722678
+              }
+            }
+          },
+          "extra": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 164758,
+              "auroc": 0.14330317899598882,
+              "aupr_unknown": 0.18934904329595678,
+              "unknown_detection_rate": 0.021759186200366598,
+              "known_rejection_rate": 0.311907956661927,
+              "threshold": 2076.576354722678
+            },
+            "macro_auroc": 0.5408521562255821,
+            "macro_detection_rate": 0.5161246990039541,
+            "per_unknown_class": {
+              "DoS slowloris": {
+                "n_known": 399464,
+                "n_unknown": 5796,
+                "auroc": 0.6855879826690332,
+                "aupr_unknown": 0.13612878699166472,
+                "unknown_detection_rate": 0.5873015873015873,
+                "known_rejection_rate": 0.311907956661927,
+                "threshold": 2076.576354722678
+              },
+              "Heartbleed": {
+                "n_known": 399464,
+                "n_unknown": 11,
+                "auroc": 0.8322866277175052,
+                "aupr_unknown": 8.983073840278264e-05,
+                "unknown_detection_rate": 1.0,
+                "known_rejection_rate": 0.311907956661927,
+                "threshold": 2076.576354722678
+              },
+              "PortScan": {
+                "n_known": 399464,
+                "n_unknown": 158930,
+                "auroc": 0.12342891749530668,
+                "aupr_unknown": 0.1799819886192751,
+                "unknown_detection_rate": 0.0010067325237525955,
+                "known_rejection_rate": 0.311907956661927,
+                "threshold": 2076.576354722678
+              },
+              "Web Attack-Sql Injection": {
+                "n_known": 399464,
+                "n_unknown": 21,
+                "auroc": 0.5221050970204837,
+                "aupr_unknown": 6.558733033339284e-05,
+                "unknown_detection_rate": 0.47619047619047616,
+                "known_rejection_rate": 0.311907956661927,
+                "threshold": 2076.576354722678
+              }
+            }
+          }
+        }
+      },
+      "1_post_encoder_recal_2018pp": {
+        "EFC": {
+          "accuracy_pre": 0.8527927422746481,
+          "macro_f1_present_pre": 0.16561176550729861,
+          "macro_f1_present_post": 0.1644288187103204,
+          "macro_f1_all8_pre": 0.1449102948188863,
+          "macro_f1_all8_post": 0.14387521637153033,
+          "primary": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 4161,
+              "auroc": 0.3687093769818825,
+              "aupr_unknown": 0.008212261403823692,
+              "unknown_detection_rate": 0.02138908916125931,
+              "known_rejection_rate": 0.052540404141549674,
+              "threshold": 2259.4384616471298
+            },
+            "macro_auroc": 0.47084043897540867,
+            "macro_detection_rate": 0.09609221453075421,
+            "per_unknown_class": {
+              "Bot": {
+                "n_known": 399464,
+                "n_unknown": 1966,
+                "auroc": 0.4330513919934502,
+                "aupr_unknown": 0.00463359505765357,
+                "unknown_detection_rate": 0.003051881993896236,
+                "known_rejection_rate": 0.052540404141549674,
+                "threshold": 2259.4384616471298
+              },
+              "Infiltration": {
+                "n_known": 399464,
+                "n_unknown": 36,
+                "auroc": 0.8637916127054699,
+                "aupr_unknown": 0.0006126003614519952,
+                "unknown_detection_rate": 0.3333333333333333,
+                "known_rejection_rate": 0.052540404141549674,
+                "threshold": 2259.4384616471298
+              },
+              "Web Attack-Brute Force": {
+                "n_known": 399464,
+                "n_unknown": 1507,
+                "auroc": 0.31498708435195666,
+                "aupr_unknown": 0.0032238025648313163,
+                "unknown_detection_rate": 0.046449900464499004,
+                "known_rejection_rate": 0.052540404141549674,
+                "threshold": 2259.4384616471298
+              },
+              "Web Attack-XSS": {
+                "n_known": 399464,
+                "n_unknown": 652,
+                "auroc": 0.27153166685075786,
+                "aupr_unknown": 0.001390589088148002,
+                "unknown_detection_rate": 0.0015337423312883436,
+                "known_rejection_rate": 0.052540404141549674,
+                "threshold": 2259.4384616471298
+              }
+            }
+          },
+          "extra": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 164758,
+              "auroc": 0.14330317899598882,
+              "aupr_unknown": 0.18934904329595678,
+              "unknown_detection_rate": 0.011750567498998532,
+              "known_rejection_rate": 0.052540404141549674,
+              "threshold": 2259.4384616471298
+            },
+            "macro_auroc": 0.5408521562255821,
+            "macro_detection_rate": 0.08259154224830938,
+            "per_unknown_class": {
+              "DoS slowloris": {
+                "n_known": 399464,
+                "n_unknown": 5796,
+                "auroc": 0.6855879826690332,
+                "aupr_unknown": 0.13612878699166472,
+                "unknown_detection_rate": 0.3302277432712215,
+                "known_rejection_rate": 0.052540404141549674,
+                "threshold": 2259.4384616471298
+              },
+              "Heartbleed": {
+                "n_known": 399464,
+                "n_unknown": 11,
+                "auroc": 0.8322866277175052,
+                "aupr_unknown": 8.983073840278264e-05,
+                "unknown_detection_rate": 0.0,
+                "known_rejection_rate": 0.052540404141549674,
+                "threshold": 2259.4384616471298
+              },
+              "PortScan": {
+                "n_known": 399464,
+                "n_unknown": 158930,
+                "auroc": 0.12342891749530668,
+                "aupr_unknown": 0.1799819886192751,
+                "unknown_detection_rate": 0.00013842572201598188,
+                "known_rejection_rate": 0.052540404141549674,
+                "threshold": 2259.4384616471298
+              },
+              "Web Attack-Sql Injection": {
+                "n_known": 399464,
+                "n_unknown": 21,
+                "auroc": 0.5221050970204837,
+                "aupr_unknown": 6.558733033339284e-05,
+                "unknown_detection_rate": 0.0,
+                "known_rejection_rate": 0.052540404141549674,
+                "threshold": 2259.4384616471298
+              }
+            }
+          }
+        },
+        "EFC (2017 Class Refit)": {
+          "updated_classes": {
+            "0": 340957,
+            "2": 19160,
+            "3": 1544,
+            "4": 34754,
+            "5": 964,
+            "6": 1186,
+            "7": 887
+          },
+          "accuracy_pre": 0.9622218773156029,
+          "macro_f1_present_pre": 0.8219996183314368,
+          "macro_f1_present_post": 0.8176768116358034,
+          "macro_f1_all8_pre": 0.7192496660400071,
+          "macro_f1_all8_post": 0.715467210181328,
+          "primary": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 4161,
+              "auroc": 0.6052929388490406,
+              "aupr_unknown": 0.017012593586950262,
+              "unknown_detection_rate": 0.06368661379476087,
+              "known_rejection_rate": 0.05206977349648529,
+              "threshold": 2029.191254549498
+            },
+            "macro_auroc": 0.6680716184325945,
+            "macro_detection_rate": 0.2564425335810211,
+            "per_unknown_class": {
+              "Bot": {
+                "n_known": 399464,
+                "n_unknown": 1966,
+                "auroc": 0.6871267486988006,
+                "aupr_unknown": 0.013921143444656047,
+                "unknown_detection_rate": 0.03204476093591048,
+                "known_rejection_rate": 0.05206977349648529,
+                "threshold": 2029.191254549498
+              },
+              "Infiltration": {
+                "n_known": 399464,
+                "n_unknown": 36,
+                "auroc": 0.9382894258862431,
+                "aupr_unknown": 0.00251481203058654,
+                "unknown_detection_rate": 0.8611111111111112,
+                "known_rejection_rate": 0.05206977349648529,
+                "threshold": 2029.191254549498
+              },
+              "Web Attack-Brute Force": {
+                "n_known": 399464,
+                "n_unknown": 1507,
+                "auroc": 0.5279472236659101,
+                "aupr_unknown": 0.006088717194885727,
+                "unknown_detection_rate": 0.09887193098871931,
+                "known_rejection_rate": 0.05206977349648529,
+                "threshold": 2029.191254549498
+              },
+              "Web Attack-XSS": {
+                "n_known": 399464,
+                "n_unknown": 652,
+                "auroc": 0.5189230754794246,
+                "aupr_unknown": 0.002075378487860633,
+                "unknown_detection_rate": 0.03374233128834356,
+                "known_rejection_rate": 0.05206977349648529,
+                "threshold": 2029.191254549498
+              }
+            }
+          },
+          "extra": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 164758,
+              "auroc": 0.35524179908694886,
+              "aupr_unknown": 0.23098520298855565,
+              "unknown_detection_rate": 0.014087328081185738,
+              "known_rejection_rate": 0.05206977349648529,
+              "threshold": 2029.191254549498
+            },
+            "macro_auroc": 0.6929927829739176,
+            "macro_detection_rate": 0.20275234729475589,
+            "per_unknown_class": {
+              "DoS slowloris": {
+                "n_known": 399464,
+                "n_unknown": 5796,
+                "auroc": 0.8689221928243059,
+                "aupr_unknown": 0.19167808095647443,
+                "unknown_detection_rate": 0.38181504485852313,
+                "known_rejection_rate": 0.05206977349648529,
+                "threshold": 2029.191254549498
+              },
+              "Heartbleed": {
+                "n_known": 399464,
+                "n_unknown": 11,
+                "auroc": 0.9059253035431114,
+                "aupr_unknown": 0.0001603545173226547,
+                "unknown_detection_rate": 0.0,
+                "known_rejection_rate": 0.05206977349648529,
+                "threshold": 2029.191254549498
+              },
+              "PortScan": {
+                "n_known": 399464,
+                "n_unknown": 158930,
+                "auroc": 0.3364299726867124,
+                "aupr_unknown": 0.21804745680651016,
+                "unknown_detection_rate": 0.0006229157490719185,
+                "known_rejection_rate": 0.05206977349648529,
+                "threshold": 2029.191254549498
+              },
+              "Web Attack-Sql Injection": {
+                "n_known": 399464,
+                "n_unknown": 21,
+                "auroc": 0.660693662841541,
+                "aupr_unknown": 0.00029063561844172077,
+                "unknown_detection_rate": 0.42857142857142855,
+                "known_rejection_rate": 0.05206977349648529,
+                "threshold": 2029.191254549498
+              }
+            }
+          }
+        }
+      },
+      "1b_unsupervised_benign_only_vs_primary_unknown": {
+        "EFC": {
+          "overall": {
+            "n_known": 340956,
+            "n_unknown": 4161,
+            "auroc": 0.38608531958512327,
+            "aupr_unknown": 0.010499934317328163,
+            "unknown_detection_rate": 0.02883922134102379,
+            "known_rejection_rate": 0.04657199169394291,
+            "threshold": 2244.7792307697555
+          },
+          "macro_auroc": 0.4883430909614946,
+          "macro_detection_rate": 0.12222316715402695,
+          "per_unknown_class": {
+            "Bot": {
+              "n_known": 340956,
+              "n_unknown": 1966,
+              "auroc": 0.458831893351346,
+              "aupr_unknown": 0.0064304725927351696,
+              "unknown_detection_rate": 0.003051881993896236,
+              "known_rejection_rate": 0.04657199169394291,
+              "threshold": 2244.7792307697555
+            },
+            "Infiltration": {
+              "n_known": 340956,
+              "n_unknown": 36,
+              "auroc": 0.8884558336624732,
+              "aupr_unknown": 0.0009955194408479415,
+              "unknown_detection_rate": 0.4166666666666667,
+              "known_rejection_rate": 0.04657199169394291,
+              "threshold": 2244.7792307697555
+            },
+            "Web Attack-Brute Force": {
+              "n_known": 340956,
+              "n_unknown": 1507,
+              "auroc": 0.32431101665325696,
+              "aupr_unknown": 0.003972358125324278,
+              "unknown_detection_rate": 0.0630391506303915,
+              "known_rejection_rate": 0.04657199169394291,
+              "threshold": 2244.7792307697555
+            },
+            "Web Attack-XSS": {
+              "n_known": 340956,
+              "n_unknown": 652,
+              "auroc": 0.2817736201789023,
+              "aupr_unknown": 0.0016498875136787316,
+              "unknown_detection_rate": 0.006134969325153374,
+              "known_rejection_rate": 0.04657199169394291,
+              "threshold": 2244.7792307697555
+            }
+          },
+          "all_known_eval": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 4161,
+              "auroc": 0.3687093769818825,
+              "aupr_unknown": 0.008212261403823692,
+              "unknown_detection_rate": 0.02883922134102379,
+              "known_rejection_rate": 0.06839414815853244,
+              "threshold": 2244.7792307697555
+            },
+            "macro_auroc": 0.47084043897540867,
+            "macro_detection_rate": 0.12222316715402695,
+            "per_unknown_class": {
+              "Bot": {
+                "n_known": 399464,
+                "n_unknown": 1966,
+                "auroc": 0.4330513919934502,
+                "aupr_unknown": 0.00463359505765357,
+                "unknown_detection_rate": 0.003051881993896236,
+                "known_rejection_rate": 0.06839414815853244,
+                "threshold": 2244.7792307697555
+              },
+              "Infiltration": {
+                "n_known": 399464,
+                "n_unknown": 36,
+                "auroc": 0.8637916127054699,
+                "aupr_unknown": 0.0006126003614519952,
+                "unknown_detection_rate": 0.4166666666666667,
+                "known_rejection_rate": 0.06839414815853244,
+                "threshold": 2244.7792307697555
+              },
+              "Web Attack-Brute Force": {
+                "n_known": 399464,
+                "n_unknown": 1507,
+                "auroc": 0.31498708435195666,
+                "aupr_unknown": 0.0032238025648313163,
+                "unknown_detection_rate": 0.0630391506303915,
+                "known_rejection_rate": 0.06839414815853244,
+                "threshold": 2244.7792307697555
+              },
+              "Web Attack-XSS": {
+                "n_known": 399464,
+                "n_unknown": 652,
+                "auroc": 0.27153166685075786,
+                "aupr_unknown": 0.001390589088148002,
+                "unknown_detection_rate": 0.006134969325153374,
+                "known_rejection_rate": 0.06839414815853244,
+                "threshold": 2244.7792307697555
+              }
+            }
+          }
+        },
+        "EFC (Benign Refit)": {
+          "overall": {
+            "n_known": 340956,
+            "n_unknown": 4161,
+            "auroc": 0.6272570628480032,
+            "aupr_unknown": 0.019513231736362296,
+            "unknown_detection_rate": 0.05888007690459024,
+            "known_rejection_rate": 0.05148758197538685,
+            "threshold": 2042.7006199067218
+          },
+          "macro_auroc": 0.6885439408779163,
+          "macro_detection_rate": 0.24048227627787322,
+          "per_unknown_class": {
+            "Bot": {
+              "n_known": 340956,
+              "n_unknown": 1966,
+              "auroc": 0.6918499465812942,
+              "aupr_unknown": 0.014830660360704693,
+              "unknown_detection_rate": 0.02288911495422177,
+              "known_rejection_rate": 0.05148758197538685,
+              "threshold": 2042.7006199067218
+            },
+            "Infiltration": {
+              "n_known": 340956,
+              "n_unknown": 36,
+              "auroc": 0.9369485684695711,
+              "aupr_unknown": 0.0025599541705482653,
+              "unknown_detection_rate": 0.8055555555555556,
+              "known_rejection_rate": 0.05148758197538685,
+              "threshold": 2042.7006199067218
+            },
+            "Web Attack-Brute Force": {
+              "n_known": 340956,
+              "n_unknown": 1507,
+              "auroc": 0.5641678702577435,
+              "aupr_unknown": 0.0072242263557744865,
+              "unknown_detection_rate": 0.0982083609820836,
+              "known_rejection_rate": 0.05148758197538685,
+              "threshold": 2042.7006199067218
+            },
+            "Web Attack-XSS": {
+              "n_known": 340956,
+              "n_unknown": 652,
+              "auroc": 0.5612093782030562,
+              "aupr_unknown": 0.0026679951806489227,
+              "unknown_detection_rate": 0.0352760736196319,
+              "known_rejection_rate": 0.05148758197538685,
+              "threshold": 2042.7006199067218
+            }
+          },
+          "all_known_eval": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 4161,
+              "auroc": 0.5740656562947438,
+              "aupr_unknown": 0.012512095867874964,
+              "unknown_detection_rate": 0.05888007690459024,
+              "known_rejection_rate": 0.10300803076122003,
+              "threshold": 2042.7006199067218
+            },
+            "macro_auroc": 0.641189660691787,
+            "macro_detection_rate": 0.24048227627787322,
+            "per_unknown_class": {
+              "Bot": {
+                "n_known": 399464,
+                "n_unknown": 1966,
+                "auroc": 0.6363344958286831,
+                "aupr_unknown": 0.008164193551497483,
+                "unknown_detection_rate": 0.02288911495422177,
+                "known_rejection_rate": 0.10300803076122003,
+                "threshold": 2042.7006199067218
+              },
+              "Infiltration": {
+                "n_known": 399464,
+                "n_unknown": 36,
+                "auroc": 0.9084688413029014,
+                "aupr_unknown": 0.0011456845391365675,
+                "unknown_detection_rate": 0.8055555555555556,
+                "known_rejection_rate": 0.10300803076122003,
+                "threshold": 2042.7006199067218
+              },
+              "Web Attack-Brute Force": {
+                "n_known": 399464,
+                "n_unknown": 1507,
+                "auroc": 0.514547180680639,
+                "aupr_unknown": 0.0047048017403471115,
+                "unknown_detection_rate": 0.0982083609820836,
+                "known_rejection_rate": 0.10300803076122003,
+                "threshold": 2042.7006199067218
+              },
+              "Web Attack-XSS": {
+                "n_known": 399464,
+                "n_unknown": 652,
+                "auroc": 0.5054081249549243,
+                "aupr_unknown": 0.002016553462854469,
+                "unknown_detection_rate": 0.0352760736196319,
+                "known_rejection_rate": 0.10300803076122003,
+                "threshold": 2042.7006199067218
+              }
+            }
+          }
+        }
+      },
+      "2_target_pp_and_recal": {
+        "EFC": {
+          "accuracy_pre": 0.853533735205175,
+          "macro_f1_present_pre": 0.13156856919045948,
+          "macro_f1_present_post": 0.12763313362710074,
+          "macro_f1_all8_pre": 0.11512249804165203,
+          "macro_f1_all8_post": 0.11167899192371314,
+          "primary": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 4161,
+              "auroc": 0.3898247031820524,
+              "aupr_unknown": 0.008346961032285277,
+              "unknown_detection_rate": 0.011055034847392453,
+              "known_rejection_rate": 0.052645545030340656,
+              "threshold": 2482.267035755822
+            },
+            "macro_auroc": 0.4858395688118597,
+            "macro_detection_rate": 0.05522100025314585,
+            "per_unknown_class": {
+              "Bot": {
+                "n_known": 399464,
+                "n_unknown": 1966,
+                "auroc": 0.43482984391352986,
+                "aupr_unknown": 0.004426371988178125,
+                "unknown_detection_rate": 0.001017293997965412,
+                "known_rejection_rate": 0.052645545030340656,
+                "threshold": 2482.267035755822
+              },
+              "Infiltration": {
+                "n_known": 399464,
+                "n_unknown": 36,
+                "auroc": 0.8381668936374742,
+                "aupr_unknown": 0.0004020157305946319,
+                "unknown_detection_rate": 0.19444444444444445,
+                "known_rejection_rate": 0.052645545030340656,
+                "threshold": 2482.267035755822
+              },
+              "Web Attack-Brute Force": {
+                "n_known": 399464,
+                "n_unknown": 1507,
+                "auroc": 0.3508016211198786,
+                "aupr_unknown": 0.003497748634469305,
+                "unknown_detection_rate": 0.023888520238885203,
+                "known_rejection_rate": 0.052645545030340656,
+                "threshold": 2482.267035755822
+              },
+              "Web Attack-XSS": {
+                "n_known": 399464,
+                "n_unknown": 652,
+                "auroc": 0.31955991657655614,
+                "aupr_unknown": 0.0014772862752238322,
+                "unknown_detection_rate": 0.0015337423312883436,
+                "known_rejection_rate": 0.052645545030340656,
+                "threshold": 2482.267035755822
+              }
+            }
+          },
+          "extra": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 164758,
+              "auroc": 0.15821132008372057,
+              "aupr_unknown": 0.18886189963067454,
+              "unknown_detection_rate": 0.0011592760290850823,
+              "known_rejection_rate": 0.052645545030340656,
+              "threshold": 2482.267035755822
+            },
+            "macro_auroc": 0.5061289954672921,
+            "macro_detection_rate": 0.07861856922135031,
+            "per_unknown_class": {
+              "DoS slowloris": {
+                "n_known": 399464,
+                "n_unknown": 5796,
+                "auroc": 0.6015396418813356,
+                "aupr_unknown": 0.027592818317226736,
+                "unknown_detection_rate": 0.028640441683919944,
+                "known_rejection_rate": 0.052645545030340656,
+                "threshold": 2482.267035755822
+              },
+              "Heartbleed": {
+                "n_known": 399464,
+                "n_unknown": 11,
+                "auroc": 0.698441821131225,
+                "aupr_unknown": 5.456214919743426e-05,
+                "unknown_detection_rate": 0.0,
+                "known_rejection_rate": 0.052645545030340656,
+                "threshold": 2482.267035755822
+              },
+              "PortScan": {
+                "n_known": 399464,
+                "n_unknown": 158930,
+                "auroc": 0.14195016534671404,
+                "aupr_unknown": 0.18336458341998024,
+                "unknown_detection_rate": 0.00011954948719562071,
+                "known_rejection_rate": 0.052645545030340656,
+                "threshold": 2482.267035755822
+              },
+              "Web Attack-Sql Injection": {
+                "n_known": 399464,
+                "n_unknown": 21,
+                "auroc": 0.5825843535098937,
+                "aupr_unknown": 0.00019401134036228177,
+                "unknown_detection_rate": 0.2857142857142857,
+                "known_rejection_rate": 0.052645545030340656,
+                "threshold": 2482.267035755822
+              }
+            }
+          }
+        },
+        "EFC (Target Refit)": {
+          "accuracy_pre": 0.9677167404321791,
+          "macro_f1_present_pre": 0.8620912547148689,
+          "macro_f1_present_post": 0.8555084209726697,
+          "macro_f1_all8_pre": 0.7543298478755103,
+          "macro_f1_all8_post": 0.7485698683510859,
+          "primary": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 4161,
+              "auroc": 0.6066798288245061,
+              "aupr_unknown": 0.01862640935309074,
+              "unknown_detection_rate": 0.2198990627253064,
+              "known_rejection_rate": 0.05292592073378327,
+              "threshold": 2082.230396539836
+            },
+            "macro_auroc": 0.6849166477637526,
+            "macro_detection_rate": 0.3524372317201187,
+            "per_unknown_class": {
+              "Bot": {
+                "n_known": 399464,
+                "n_unknown": 1966,
+                "auroc": 0.6221362605036221,
+                "aupr_unknown": 0.015562850893612415,
+                "unknown_detection_rate": 0.36266531027466936,
+                "known_rejection_rate": 0.05292592073378327,
+                "threshold": 2082.230396539836
+              },
+              "Infiltration": {
+                "n_known": 399464,
+                "n_unknown": 36,
+                "auroc": 0.9442784929027119,
+                "aupr_unknown": 0.003185687376939072,
+                "unknown_detection_rate": 0.9166666666666666,
+                "known_rejection_rate": 0.05292592073378327,
+                "threshold": 2082.230396539836
+              },
+              "Web Attack-Brute Force": {
+                "n_known": 399464,
+                "n_unknown": 1507,
+                "auroc": 0.5875095388271512,
+                "aupr_unknown": 0.004796824247834199,
+                "unknown_detection_rate": 0.0982083609820836,
+                "known_rejection_rate": 0.05292592073378327,
+                "threshold": 2082.230396539836
+              },
+              "Web Attack-XSS": {
+                "n_known": 399464,
+                "n_unknown": 652,
+                "auroc": 0.5857422988215251,
+                "aupr_unknown": 0.001985526735193932,
+                "unknown_detection_rate": 0.032208588957055216,
+                "known_rejection_rate": 0.05292592073378327,
+                "threshold": 2082.230396539836
+              }
+            }
+          },
+          "extra": {
+            "overall": {
+              "n_known": 399464,
+              "n_unknown": 164758,
+              "auroc": 0.6839645442464736,
+              "aupr_unknown": 0.3704770966688074,
+              "unknown_detection_rate": 0.022481457653042644,
+              "known_rejection_rate": 0.05292592073378327,
+              "threshold": 2082.230396539836
+            },
+            "macro_auroc": 0.8009567451949615,
+            "macro_detection_rate": 0.4182602853008063,
+            "per_unknown_class": {
+              "DoS slowloris": {
+                "n_known": 399464,
+                "n_unknown": 5796,
+                "auroc": 0.8880167177641228,
+                "aupr_unknown": 0.30470398031286894,
+                "unknown_detection_rate": 0.5755693581780539,
+                "known_rejection_rate": 0.05292592073378327,
+                "threshold": 2082.230396539836
+              },
+              "Heartbleed": {
+                "n_known": 399464,
+                "n_unknown": 11,
+                "auroc": 0.99965840590027,
+                "aupr_unknown": 0.12869303236154928,
+                "unknown_detection_rate": 1.0,
+                "known_rejection_rate": 0.05292592073378327,
+                "threshold": 2082.230396539836
+              },
+              "PortScan": {
+                "n_known": 399464,
+                "n_unknown": 158930,
+                "auroc": 0.6765069949048531,
+                "aupr_unknown": 0.3514417592073582,
+                "unknown_detection_rate": 0.0022336877870760712,
+                "known_rejection_rate": 0.05292592073378327,
+                "threshold": 2082.230396539836
+              },
+              "Web Attack-Sql Injection": {
+                "n_known": 399464,
+                "n_unknown": 21,
+                "auroc": 0.6396448622106004,
+                "aupr_unknown": 0.00011918144081676452,
+                "unknown_detection_rate": 0.09523809523809523,
+                "known_rejection_rate": 0.05292592073378327,
+                "threshold": 2082.230396539836
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

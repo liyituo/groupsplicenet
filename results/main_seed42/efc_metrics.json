@@ -1,0 +1,71 @@
+{
+  "method": "EFC",
+  "training_revision": "efc_lw4_strict_frozen_v1",
+  "split_version": "group-splice-time30-known-stratified-v2",
+  "known_accuracy": 0.942351654421919,
+  "known_macro_f1_pre_rejection": 0.6187923342834424,
+  "known_macro_f1_post_rejection": 0.6127472661988612,
+  "overall": {
+    "available": true,
+    "n_known": 2262875,
+    "n_unknown": 55485,
+    "auroc": 0.5445722073679986,
+    "aupr_unknown": 0.06091551225036536,
+    "known_rejection_rate": 0.048857758382588524,
+    "unknown_detection_rate": 0.39104262413264845,
+    "threshold": 2076.576354722678,
+    "score_direction": "higher_is_more_unknown"
+  },
+  "per_unknown_class": {
+    "Bot": {
+      "available": true,
+      "n_known": 2262875,
+      "n_unknown": 41670,
+      "auroc": 0.5440477002931297,
+      "aupr_unknown": 0.05825037014994172,
+      "known_rejection_rate": 0.048857758382588524,
+      "unknown_detection_rate": 0.48267338612910965,
+      "threshold": 2076.576354722678,
+      "score_direction": "higher_is_more_unknown"
+    },
+    "Infilteration": {
+      "available": true,
+      "n_known": 2262875,
+      "n_unknown": 13669,
+      "auroc": 0.545128773477373,
+      "aupr_unknown": 0.008572849985551863,
+      "known_rejection_rate": 0.048857758382588524,
+      "unknown_detection_rate": 0.10951788718999195,
+      "threshold": 2076.576354722678,
+      "score_direction": "higher_is_more_unknown"
+    },
+    "Brute Force -Web": {
+      "available": true,
+      "n_known": 2262875,
+      "n_unknown": 98,
+      "auroc": 0.6660530163565177,
+      "aupr_unknown": 0.0006839056381476938,
+      "known_rejection_rate": 0.048857758382588524,
+      "unknown_detection_rate": 0.6428571428571429,
+      "threshold": 2076.576354722678,
+      "score_direction": "higher_is_more_unknown"
+    },
+    "Brute Force -XSS": {
+      "available": true,
+      "n_known": 2262875,
+      "n_unknown": 48,
+      "auroc": 0.5933927986153308,
+      "aupr_unknown": 0.00011144620549264115,
+      "known_rejection_rate": 0.048857758382588524,
+      "unknown_detection_rate": 0.5,
+      "threshold": 2076.576354722678,
+      "score_direction": "higher_is_more_unknown"
+    }
+  },
+  "macro_auroc_four_unknown": 0.5871555721855878,
+  "test_row_ids_sha256": {
+    "test": "fc05ac640f7c343843939f166986100ba0dd560d5b1137f1a16e7c2831b23267",
+    "unknown_test": "868a7cf56c67f30237379482af04639212b5e03c60507868a34df8c3f6e51fa3"
+  },
+  "checkpoint_and_threshold_frozen_before_test_read": true
+}

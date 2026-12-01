@@ -1,0 +1,51 @@
+{
+  "category_order_identical": true,
+  "known_classes": [
+    "Benign",
+    "DDOS attack-HOIC",
+    "DDoS attacks-LOIC-HTTP",
+    "DoS attacks-GoldenEye",
+    "DoS attacks-Hulk",
+    "DoS attacks-SlowHTTPTest",
+    "FTP-BruteForce",
+    "SSH-Bruteforce"
+  ],
+  "unknown_classes": [
+    "Bot",
+    "Infilteration",
+    "Brute Force -Web",
+    "Brute Force -XSS"
+  ],
+  "known_unknown_disjoint": true,
+  "split_version": "group-splice-time30-known-stratified-v2",
+  "split_seed": 42,
+  "time_bin_seconds": 30,
+  "target_known_ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "group_counts": {
+    "train": 6744,
+    "val": 1581,
+    "test": 1465
+  },
+  "all_time_bins_have_one_assignment": true,
+  "time_bin_sets_disjoint": true,
+  "preprocessor_and_feature_order_identical": true,
+  "known_split_identity": {
+    "split_version": "group-splice-time30-known-stratified-v2",
+    "feature_hash": "22325ade9b1f8ef92fd3a3e266a894fd210b416efba9c9e0969de473d3321933",
+    "train_row_ids_sha256": "33a651c00e815e796276bfa99330796ee3bdcb9de87261b92d2661ae4e8761bc",
+    "val_row_ids_sha256": "27364612dd45e34f6d2d559aad2d71779db70dccdfab67f2e90f8339d1a2404e",
+    "train_count": 10582682,
+    "val_count": 2275491
+  },
+  "known_row_reconstruction_verified": true,
+  "expected_test_row_ids_sha256": {
+    "test": "fc05ac640f7c343843939f166986100ba0dd560d5b1137f1a16e7c2831b23267",
+    "unknown_test": "868a7cf56c67f30237379482af04639212b5e03c60507868a34df8c3f6e51fa3"
+  },
+  "test_rows_rechecked_after_current_model_freeze": false,
+  "note": "The current trainer verifies reconstructed known rows before its first update, and known/unknown test row IDs after freezing the model and validation threshold."
+}

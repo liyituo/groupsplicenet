@@ -1,0 +1,21 @@
+{
+  "training_revision": "weighted_ce_cosine_v2",
+  "completed_epochs": 50,
+  "checkpoint_matches_best_model": true,
+  "split_and_preprocessor_match_lw4": true,
+  "test_rows_match_lw4": true,
+  "author_metric_replay_identical": true,
+  "unknown_detected_count": 82,
+  "known_rejected_count": 15115,
+  "overall": {
+    "available": true,
+    "n_known": 2262875,
+    "n_unknown": 55485,
+    "auroc": 0.5600335480285228,
+    "aupr_unknown": 0.027245248525513754,
+    "known_rejection_rate": 0.006679555874716898,
+    "unknown_detection_rate": 0.001477876903667658,
+    "threshold": -15.471691131591797,
+    "score_direction": "higher_is_more_unknown"
+  }
+}

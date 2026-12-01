@@ -1,0 +1,108 @@
+{
+  "description": "Raw third-party public datasets used in GroupSpliceNet experiments. Raw CSVs are NOT redistributed in this repository; download from official sources and verify filenames/byte sizes below.",
+  "datasets": {
+    "CSE-CIC-IDS2018": {
+      "official_url": "https://www.unb.ca/cic/datasets/ids-2018.html",
+      "expected_dir": "data/raw",
+      "files": [
+        {
+          "filename": "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 352368373
+        },
+        {
+          "filename": "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 333723605
+        },
+        {
+          "filename": "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 382840456
+        },
+        {
+          "filename": "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 4054925350
+        },
+        {
+          "filename": "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 107842858
+        },
+        {
+          "filename": "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 375945899
+        },
+        {
+          "filename": "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 382636202
+        },
+        {
+          "filename": "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 358223333
+        },
+        {
+          "filename": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 328893673
+        },
+        {
+          "filename": "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+          "size_bytes": 209249758
+        }
+      ]
+    },
+    "CICIDS2017": {
+      "official_url": "https://www.unb.ca/cic/datasets/ids-2017.html",
+      "expected_dir": "data/cicids2017/MachineLearningCVE",
+      "files": [
+        {
+          "filename": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+          "size_bytes": 77123859
+        },
+        {
+          "filename": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+          "size_bytes": 76906168
+        },
+        {
+          "filename": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+          "size_bytes": 58316725
+        },
+        {
+          "filename": "Monday-WorkingHours.pcap_ISCX.csv",
+          "size_bytes": 176927918
+        },
+        {
+          "filename": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+          "size_bytes": 83102436
+        },
+        {
+          "filename": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+          "size_bytes": 52023263
+        },
+        {
+          "filename": "Tuesday-WorkingHours.pcap_ISCX.csv",
+          "size_bytes": 135078995
+        },
+        {
+          "filename": "Wednesday-workingHours.pcap_ISCX.csv",
+          "size_bytes": 225166395
+        }
+      ]
+    },
+    "InSDN": {
+      "official_url": "https://aseados.ucd.ie/datasets/SDN/",
+      "expected_dir": "data/insdn/InSDN_DatasetCSV",
+      "files": [
+        {
+          "filename": "Normal_data.csv",
+          "size_bytes": 33608939
+        },
+        {
+          "filename": "OVS.csv",
+          "size_bytes": 55312637
+        },
+        {
+          "filename": "metasploitable-2.csv",
+          "size_bytes": 52789315
+        }
+      ]
+    }
+  },
+  "semantic_feature_groups_71d": null
+}

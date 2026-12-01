@@ -1,0 +1,106 @@
+{
+  "method": "RPM-Net",
+  "training_revision": "weighted_ce_cosine_v2",
+  "split_version": "group-splice-time30-known-stratified-v2",
+  "best_epoch": 14,
+  "best_val_macro_f1": 0.88933007397363,
+  "known_macro_f1_pre_rejection": 0.8886957577065129,
+  "known_macro_f1_post_rejection": 0.8892073332850863,
+  "overall": {
+    "available": true,
+    "n_known": 2262875,
+    "n_unknown": 55485,
+    "auroc": 0.5600335480285228,
+    "aupr_unknown": 0.027245248525513754,
+    "known_rejection_rate": 0.006679555874716898,
+    "unknown_detection_rate": 0.001477876903667658,
+    "threshold": -15.471691131591797,
+    "score_direction": "higher_is_more_unknown"
+  },
+  "per_unknown_class": {
+    "Bot": {
+      "available": true,
+      "n_known": 2262875,
+      "n_unknown": 41670,
+      "auroc": 0.5595455294776772,
+      "aupr_unknown": 0.020623857205765525,
+      "known_rejection_rate": 0.006679555874716898,
+      "unknown_detection_rate": 0.00014398848092152627,
+      "threshold": -15.471691131591797,
+      "score_direction": "higher_is_more_unknown"
+    },
+    "Infilteration": {
+      "available": true,
+      "n_known": 2262875,
+      "n_unknown": 13669,
+      "auroc": 0.561495057179391,
+      "aupr_unknown": 0.006857122341221818,
+      "known_rejection_rate": 0.006679555874716898,
+      "unknown_detection_rate": 0.005486868095690979,
+      "threshold": -15.471691131591797,
+      "score_direction": "higher_is_more_unknown"
+    },
+    "Brute Force -Web": {
+      "available": true,
+      "n_known": 2262875,
+      "n_unknown": 98,
+      "auroc": 0.5639603290468262,
+      "aupr_unknown": 5.172195385992675e-05,
+      "known_rejection_rate": 0.006679555874716898,
+      "unknown_detection_rate": 0.01020408163265306,
+      "threshold": -15.471691131591797,
+      "score_direction": "higher_is_more_unknown"
+    },
+    "Brute Force -XSS": {
+      "available": true,
+      "n_known": 2262875,
+      "n_unknown": 48,
+      "auroc": 0.5594822957520853,
+      "aupr_unknown": 2.4259503913361226e-05,
+      "known_rejection_rate": 0.006679555874716898,
+      "unknown_detection_rate": 0.0,
+      "threshold": -15.471691131591797,
+      "score_direction": "higher_is_more_unknown"
+    }
+  },
+  "per_known_class": {
+    "Benign": {
+      "n": 1974177,
+      "rejection_rate": 0.00488203438698759
+    },
+    "DDOS attack-HOIC": {
+      "n": 104554,
+      "rejection_rate": 0.00017215984084779158
+    },
+    "DDoS attacks-LOIC-HTTP": {
+      "n": 87664,
+      "rejection_rate": 0.061518981565979194
+    },
+    "DoS attacks-GoldenEye": {
+      "n": 6309,
+      "rejection_rate": 0.0068156601680139485
+    },
+    "DoS attacks-Hulk": {
+      "n": 63889,
+      "rejection_rate": 1.5652146691918797e-05
+    },
+    "DoS attacks-SlowHTTPTest": {
+      "n": 2943,
+      "rejection_rate": 0.0
+    },
+    "FTP-BruteForce": {
+      "n": 5845,
+      "rejection_rate": 0.0
+    },
+    "SSH-Bruteforce": {
+      "n": 17494,
+      "rejection_rate": 0.0012575740253801303
+    }
+  },
+  "test_row_ids_sha256": {
+    "test": "fc05ac640f7c343843939f166986100ba0dd560d5b1137f1a16e7c2831b23267",
+    "unknown_test": "868a7cf56c67f30237379482af04639212b5e03c60507868a34df8c3f6e51fa3"
+  },
+  "checkpoint_and_threshold_frozen_before_test_read": true,
+  "macro_auroc_four_unknown": 0.5611208028639949
+}

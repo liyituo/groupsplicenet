@@ -1,0 +1,501 @@
+{
+  "known_accuracy": 0.9893024598233573,
+  "known_macro_f1_pre_rejection": 0.8906642913379743,
+  "known_macro_f1_post_rejection": 0.8868819755271006,
+  "historical_known_macro_f1_reference": 0.9164,
+  "known_reject_rate_test": 0.053548789211624134,
+  "thresholds": {
+    "standardized_prototype_distance": 116.6299819946289,
+    "sum_prototype_distance": 4.244382381439209,
+    "max_prototype_distance": 2.648799419403076,
+    "max_group_residual": 2.532589912414551
+  },
+  "context_weight_rms": 0.0,
+  "scores": {
+    "standardized_prototype_distance": {
+      "overall": {
+        "available": true,
+        "n_known": 2259024,
+        "n_unknown": 47374,
+        "auroc": 0.8575735200372009,
+        "aupr_unknown": 0.5291769118815383,
+        "known_rejection_rate": 0.053548789211624134,
+        "unknown_detection_rate": 0.5441592434668806,
+        "operating_threshold": 116.6299819946289,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "Bot": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 34848,
+          "auroc": 0.9736371445478529,
+          "aupr_unknown": 0.6947021375598184,
+          "known_rejection_rate": 0.053548789211624134,
+          "unknown_detection_rate": 0.7285066574839302,
+          "operating_threshold": 116.6299819946289,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -Web": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 95,
+          "auroc": 0.7374816385539205,
+          "aupr_unknown": 9.530460279307066e-05,
+          "known_rejection_rate": 0.053548789211624134,
+          "unknown_detection_rate": 0.031578947368421054,
+          "operating_threshold": 116.6299819946289,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -XSS": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 47,
+          "auroc": 0.7120611765231546,
+          "aupr_unknown": 0.00018514655879482914,
+          "known_rejection_rate": 0.053548789211624134,
+          "unknown_detection_rate": 0.1276595744680851,
+          "operating_threshold": 116.6299819946289,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Infilteration": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 12384,
+          "auroc": 0.532449377751903,
+          "aupr_unknown": 0.005891546562768579,
+          "known_rejection_rate": 0.053548789211624134,
+          "unknown_detection_rate": 0.03092700258397933,
+          "operating_threshold": 116.6299819946289,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.7389073343442079,
+      "val_p95_threshold": 116.6299819946289,
+      "infiltration_bootstrap": {
+        "auroc": 0.532449377751903,
+        "ci_low": 0.5084607910913128,
+        "ci_high": 0.5602585021514012
+      },
+      "infiltration_contribution": false
+    },
+    "sum_prototype_distance": {
+      "overall": {
+        "available": true,
+        "n_known": 2259024,
+        "n_unknown": 47374,
+        "auroc": 0.8277239551779918,
+        "aupr_unknown": 0.27784308079102177,
+        "known_rejection_rate": 0.0500317836375355,
+        "unknown_detection_rate": 0.3823616329632288,
+        "operating_threshold": 4.244382381439209,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "Bot": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 34848,
+          "auroc": 0.9237085683385153,
+          "aupr_unknown": 0.3533768187545019,
+          "known_rejection_rate": 0.0500317836375355,
+          "unknown_detection_rate": 0.5082070707070707,
+          "operating_threshold": 4.244382381439209,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -Web": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 95,
+          "auroc": 0.7783713045522035,
+          "aupr_unknown": 0.00014077702344539406,
+          "known_rejection_rate": 0.0500317836375355,
+          "unknown_detection_rate": 0.07368421052631578,
+          "operating_threshold": 4.244382381439209,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -XSS": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 47,
+          "auroc": 0.838342778760566,
+          "aupr_unknown": 6.308970162315105e-05,
+          "known_rejection_rate": 0.0500317836375355,
+          "unknown_detection_rate": 0.02127659574468085,
+          "operating_threshold": 4.244382381439209,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Infilteration": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 12384,
+          "auroc": 0.5579660108694604,
+          "aupr_unknown": 0.006363479476492967,
+          "known_rejection_rate": 0.0500317836375355,
+          "unknown_detection_rate": 0.03197674418604651,
+          "operating_threshold": 4.244382381439209,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.7745971656301862,
+      "val_p95_threshold": 4.244382381439209
+    },
+    "max_prototype_distance": {
+      "overall": {
+        "available": true,
+        "n_known": 2259024,
+        "n_unknown": 47374,
+        "auroc": 0.7976686864868666,
+        "aupr_unknown": 0.06571064038900515,
+        "known_rejection_rate": 0.05129029173660837,
+        "unknown_detection_rate": 0.029383205977962595,
+        "operating_threshold": 2.648799419403076,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "Bot": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 34848,
+          "auroc": 0.8827125005060207,
+          "aupr_unknown": 0.06627050675436973,
+          "known_rejection_rate": 0.05129029173660837,
+          "unknown_detection_rate": 0.025682966023875115,
+          "operating_threshold": 2.648799419403076,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -Web": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 95,
+          "auroc": 0.7902958417813226,
+          "aupr_unknown": 0.00014929839377218686,
+          "known_rejection_rate": 0.05129029173660837,
+          "unknown_detection_rate": 0.07368421052631578,
+          "operating_threshold": 2.648799419403076,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -XSS": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 47,
+          "auroc": 0.892613109099422,
+          "aupr_unknown": 0.000139836776358342,
+          "known_rejection_rate": 0.05129029173660837,
+          "unknown_detection_rate": 0.0,
+          "operating_threshold": 2.648799419403076,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Infilteration": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 12384,
+          "auroc": 0.5580555729084395,
+          "aupr_unknown": 0.007202884398603835,
+          "known_rejection_rate": 0.05129029173660837,
+          "unknown_detection_rate": 0.0395671834625323,
+          "operating_threshold": 2.648799419403076,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.7809192560738012,
+      "val_p95_threshold": 2.648799419403076
+    },
+    "max_group_residual": {
+      "overall": {
+        "available": true,
+        "n_known": 2259024,
+        "n_unknown": 47374,
+        "auroc": 0.2242258742251731,
+        "aupr_unknown": 0.015607615268642327,
+        "known_rejection_rate": 0.050757760873722454,
+        "unknown_detection_rate": 0.008654536243509097,
+        "operating_threshold": 2.532589912414551,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "Bot": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 34848,
+          "auroc": 0.13678549794515468,
+          "aupr_unknown": 0.013177826882471043,
+          "known_rejection_rate": 0.050757760873722454,
+          "unknown_detection_rate": 0.007862718089990818,
+          "operating_threshold": 2.532589912414551,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -Web": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 95,
+          "auroc": 0.5273605559885945,
+          "aupr_unknown": 5.233170368743544e-05,
+          "known_rejection_rate": 0.050757760873722454,
+          "unknown_detection_rate": 0.07368421052631578,
+          "operating_threshold": 2.532589912414551,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -XSS": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 47,
+          "auroc": 0.3491180120641066,
+          "aupr_unknown": 1.60028941649812e-05,
+          "known_rejection_rate": 0.050757760873722454,
+          "unknown_detection_rate": 0.0425531914893617,
+          "operating_threshold": 2.532589912414551,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Infilteration": {
+          "available": true,
+          "n_known": 2259024,
+          "n_unknown": 12384,
+          "auroc": 0.46747962966445983,
+          "aupr_unknown": 0.004727075360016797,
+          "known_rejection_rate": 0.050757760873722454,
+          "unknown_detection_rate": 0.01025516795865633,
+          "operating_threshold": 2.532589912414551,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.3701859239155789,
+      "val_p95_threshold": 2.532589912414551
+    }
+  },
+  "unknown_detection_rate_primary": 0.5441592434668806,
+  "best_epoch": 12,
+  "best_val_macro_f1": 0.8902545784215112,
+  "val_reject_rate": 0.049999339343836297,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.2647639679093235,
+      "loss_surprise": 0.5403291499124461,
+      "open_fraction": 0.2501392034362499,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9852409413029021,
+      "val_macro_f1": 0.8389600820860965,
+      "seconds": 1436.680336956866
+    },
+    {
+      "epoch": 2,
+      "loss": 0.2428088689844735,
+      "loss_surprise": 0.47397601555717017,
+      "open_fraction": 0.24994167005409978,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9832620558738939,
+      "val_macro_f1": 0.8238500552410056,
+      "seconds": 1462.0945833493024
+    },
+    {
+      "epoch": 3,
+      "loss": 0.23511708243572257,
+      "loss_surprise": 0.4511135566725823,
+      "open_fraction": 0.24976302131651468,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9868692385277057,
+      "val_macro_f1": 0.874019403070458,
+      "seconds": 1475.320025808178
+    },
+    {
+      "epoch": 4,
+      "loss": 0.23137069943530192,
+      "loss_surprise": 0.4401694802426488,
+      "open_fraction": 0.2500233461418435,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.987844807462772,
+      "val_macro_f1": 0.8760389988946469,
+      "seconds": 1491.1144092716277
+    },
+    {
+      "epoch": 5,
+      "loss": 0.22768750917675698,
+      "loss_surprise": 0.43346373180405484,
+      "open_fraction": 0.24999001474418625,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9856699273718658,
+      "val_macro_f1": 0.8735165043746578,
+      "seconds": 1480.0116864563897
+    },
+    {
+      "epoch": 6,
+      "loss": 0.22667295525330683,
+      "loss_surprise": 0.4320696201306534,
+      "open_fraction": 0.24974744148474853,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9890538082423463,
+      "val_macro_f1": 0.8830253190450481,
+      "seconds": 1488.15114967525
+    },
+    {
+      "epoch": 7,
+      "loss": 0.22740022652131156,
+      "loss_surprise": 0.43180315779584094,
+      "open_fraction": 0.24992354079531737,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9861892031165354,
+      "val_macro_f1": 0.879546200764481,
+      "seconds": 1507.3158052014187
+    },
+    {
+      "epoch": 8,
+      "loss": 0.2249374564177812,
+      "loss_surprise": 0.43200522349268666,
+      "open_fraction": 0.25005469465182145,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9899791673089713,
+      "val_macro_f1": 0.887593083542295,
+      "seconds": 1525.8806359125301
+    },
+    {
+      "epoch": 9,
+      "loss": 0.22402572938398763,
+      "loss_surprise": 0.4339264528075093,
+      "open_fraction": 0.24993657120006724,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9892462794047048,
+      "val_macro_f1": 0.8879337390323763,
+      "seconds": 1489.9461170062423
+    },
+    {
+      "epoch": 10,
+      "loss": 0.22358758202427337,
+      "loss_surprise": 0.4354445421724801,
+      "open_fraction": 0.25001031573709365,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.987070958876356,
+      "val_macro_f1": 0.8824635922424717,
+      "seconds": 1495.3244946654886
+    },
+    {
+      "epoch": 11,
+      "loss": 0.221686748125581,
+      "loss_surprise": 0.4357758732613734,
+      "open_fraction": 0.2500475184868867,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9902509172109739,
+      "val_macro_f1": 0.8860070940453109,
+      "seconds": 1481.0699875550345
+    },
+    {
+      "epoch": 12,
+      "loss": 0.2215495275770104,
+      "loss_surprise": 0.43450531437503864,
+      "open_fraction": 0.2499886928190667,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9894017538218959,
+      "val_macro_f1": 0.8902545784215112,
+      "seconds": 1498.7198976157233
+    },
+    {
+      "epoch": 13,
+      "loss": 0.220124232634271,
+      "loss_surprise": 0.4340272023862637,
+      "open_fraction": 0.2501392034362499,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.989714464406048,
+      "val_macro_f1": 0.8730785872317607,
+      "seconds": 878.5360226831399
+    },
+    {
+      "epoch": 14,
+      "loss": 0.22072304110762217,
+      "loss_surprise": 0.43366192614876475,
+      "open_fraction": 0.24994167005409978,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9853893687210137,
+      "val_macro_f1": 0.8426855691643627,
+      "seconds": 879.2845214698464
+    },
+    {
+      "epoch": 15,
+      "loss": 0.21913224586107605,
+      "loss_surprise": 0.4342607582279216,
+      "open_fraction": 0.24976302131651468,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9870484965667902,
+      "val_macro_f1": 0.8844086862112268,
+      "seconds": 851.5687977802008
+    },
+    {
+      "epoch": 16,
+      "loss": 0.21912851614377446,
+      "loss_surprise": 0.43537263888829875,
+      "open_fraction": 0.2500233461418435,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9897439737146935,
+      "val_macro_f1": 0.8839939357716216,
+      "seconds": 889.4700133730657
+    },
+    {
+      "epoch": 17,
+      "loss": 0.21875589850070085,
+      "loss_surprise": 0.43628481443240075,
+      "open_fraction": 0.24999001474418625,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9896638141001642,
+      "val_macro_f1": 0.8811288764111811,
+      "seconds": 900.4107607118785
+    },
+    {
+      "epoch": 18,
+      "loss": 0.2198121402770283,
+      "loss_surprise": 0.43989064846564624,
+      "open_fraction": 0.24974744148474853,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9892101635344224,
+      "val_macro_f1": 0.8779997303408558,
+      "seconds": 871.7090520481579
+    },
+    {
+      "epoch": 19,
+      "loss": 0.21920726511161062,
+      "loss_surprise": 0.44535959432006544,
+      "open_fraction": 0.24992354079531737,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.9872105775456184,
+      "val_macro_f1": 0.8808980838158422,
+      "seconds": 902.2105267941952
+    },
+    {
+      "epoch": 20,
+      "loss": 0.22089770046404292,
+      "loss_surprise": 0.45033130748308764,
+      "open_fraction": 0.25005469465182145,
+      "context_weight_rms": 0.0,
+      "val_accuracy": 0.986960849515739,
+      "val_macro_f1": 0.8830363463604787,
+      "seconds": 944.8267403077334
+    }
+  ],
+  "known_classes": [
+    "Benign",
+    "DDOS attack-HOIC",
+    "DDoS attacks-LOIC-HTTP",
+    "DoS attacks-GoldenEye",
+    "DoS attacks-Hulk",
+    "DoS attacks-SlowHTTPTest",
+    "FTP-BruteForce",
+    "SSH-Bruteforce"
+  ],
+  "unknown_classes": [
+    "Bot",
+    "Infilteration",
+    "Brute Force -Web",
+    "Brute Force -XSS"
+  ],
+  "lambda_splice": 0.1,
+  "splice_margin": 0.5,
+  "conditional_probe_trained": false,
+  "calibration_counts": {
+    "0": 1986671,
+    "1": 101441,
+    "2": 84996,
+    "3": 6271,
+    "4": 64384,
+    "5": 3293,
+    "6": 5860,
+    "7": 17554
+  }
+}

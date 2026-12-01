@@ -1,0 +1,40 @@
+{
+  "method": "EFC",
+  "training_revision": "efc_lw4_strict_frozen_v1",
+  "seed": 42,
+  "pseudocounts": 0.5,
+  "cutoff_quantile": 0.95,
+  "n_bins": 30,
+  "threshold": "known-val minimum-energy P95 inverted_cdf",
+  "threshold_value": 2076.576354722678,
+  "bundle_path": "/root/autodl-tmp/PGE-ProtoNet/LW4/sota/EFC_20261120/seed_42_frozen/freeze_bundle.pkl",
+  "bundle_sha256": "20a0ff64297c807294cf4f730bff809b6b218decaf2a02c71a70233523928046",
+  "reference_bundle_sha256": "c1854f88d1468e708dc7a42f8b32e4c3caf578d6f5ce80f006bfd05f599d58bf",
+  "feature_hash": "22325ade9b1f8ef92fd3a3e266a894fd210b416efba9c9e0969de473d3321933",
+  "known_split_identity": {
+    "split_version": "group-splice-time30-known-stratified-v2",
+    "feature_hash": "22325ade9b1f8ef92fd3a3e266a894fd210b416efba9c9e0969de473d3321933",
+    "train_row_ids_sha256": "33a651c00e815e796276bfa99330796ee3bdcb9de87261b92d2661ae4e8761bc",
+    "val_row_ids_sha256": "27364612dd45e34f6d2d559aad2d71779db70dccdfab67f2e90f8339d1a2404e",
+    "train_count": 10582682,
+    "val_count": 2275491
+  },
+  "known_classes": [
+    "Benign",
+    "DDOS attack-HOIC",
+    "DDoS attacks-LOIC-HTTP",
+    "DoS attacks-GoldenEye",
+    "DoS attacks-Hulk",
+    "DoS attacks-SlowHTTPTest",
+    "FTP-BruteForce",
+    "SSH-Bruteforce"
+  ],
+  "unknown_classes": [
+    "Bot",
+    "Infilteration",
+    "Brute Force -Web",
+    "Brute Force -XSS"
+  ],
+  "unknown_features_used_before_freeze": false,
+  "test_features_used_before_freeze": false
+}

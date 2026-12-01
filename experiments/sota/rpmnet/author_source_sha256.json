@@ -1,0 +1,21 @@
+{
+  "author_commit": "eb6eef2f930ae71987c7d0b6dbdc5771cbb228eb",
+  "source_sha256": {
+    "src/rpmnet/__init__.py": "2617763bf8b4e1af2ec1b8f1d32a9135fe13bde861d8c57ac4172acf163508b0",
+    "src/rpmnet/config.py": "30d9790759bd3112193750ecb73b68b304ca32a8c345ad5f06682268a1933962",
+    "src/rpmnet/data_utils.py": "0fcec9a576425135260afb4518a841591c3921f118df25a0ce244a668939953d",
+    "src/rpmnet/evaluation.py": "e71a661b087fac11a995989bb61f51fa03f9c0390fadc1ffce7bb8e281c57fdb",
+    "src/rpmnet/losses.py": "1451eb173a8b6bb3e243101788b66697dfb68ff97a0d02c5288e5bbe512389c6",
+    "src/rpmnet/model.py": "1e23a13e4cd26de30d8c032887bb64fa5f3cdc4703f5fbad6f46c6fb3bd7c407",
+    "src/rpmnet/training.py": "764cece571e3754cd49316d0fd95b9a33d49159849b8b95fbe83ce56776ec310"
+  },
+  "local_regression_checks": {
+    "count": 3,
+    "passed": 3,
+    "checks": [
+      "author class weights on imbalanced labels",
+      "normal entry, score direction and bit-exact interrupted resume with cosine state",
+      "legacy unweighted checkpoint resume rejected"
+    ]
+  }
+}
