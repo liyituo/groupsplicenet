@@ -1,5 +1,7 @@
 # GroupSpliceNet: Semantically Decoupled Prototypical Network for Open-Set Network Intrusion Detection
 
+**English** | [简体中文](README_zh.md) &nbsp; [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+
 Official code, pretrained model weights (including all ablations and SOTA baselines: **RPM-Net**, **CADE**, **EFC**, and **Deep kNN / Mahalanobis / MSP / MaxLogit / Energy**), dataset split fingerprints, and reproducible evaluation logs for **GroupSpliceNet**.
 
 <p align="center">
@@ -50,6 +52,7 @@ groupsplicenet/
 │   ├── ablations/
 │   ├── calibration_strategies/
 │   └── transfer/
+├── reproduction/                # Independent evaluation-only reproduction from frozen weights (65/65 assertions passed)
 ├── scripts/
 │   ├── verify_paper_tables.py   # Instant verification of all reported paper metrics from results/ JSONs
 │   └── download_release_weights.py # Downloads & SHA-256 verifies the 2 large Release v1.0.0 weight bundles
@@ -59,7 +62,9 @@ groupsplicenet/
 ├── requirements.txt
 ├── CITATION.cff                 # GitHub native citation metadata (BibTeX / APA)
 ├── LICENSE                      # Creative Commons Attribution 4.0 International (CC BY 4.0)
-└── THIRD_PARTY_LICENSES.md
+├── THIRD_PARTY_LICENSES.md
+├── README.md                    # English documentation
+└── README_zh.md                 # Chinese documentation (简体中文说明)
 ```
 
 ---
@@ -159,16 +164,6 @@ Exact split fingerprints for strict 30 s time-bin partitioning (`group-splice-ti
   - CADE: `experiments/sota/cade/train_cade_lw4_strict.py`
   - EFC: `experiments/sota/efc/fit_freeze_efc_lw4_strict.py` (install local `experiments/sota/efc` first via `pip install -e experiments/sota/efc`)
 - **Cross-dataset transfer (CICIDS2017 & InSDN)**: `experiments/transfer/run_bc8.py` and `experiments/transfer/run_bc8_efc.py`
-
----
-
-## 中文说明（简介）
-
-本仓库为论文 **GroupSpliceNet** 的官方开源复现材料，包含：
-- **核心代码与实验脚本**（`src/`、`experiments/`）：71 维六语义组解耦原型网络、跨类别单组交换正则化、非参数尺度校准与归因审计、4 项消融实验、跨数据集免训练重校准（CICIDS2017 / InSDN），以及 RPM-Net、CADE、EFC 等 SOTA 对比方法实现。
-- **数据集划分指纹**（`splits/`）：CSE-CIC-IDS2018 `seed=42/43/44` 严格 30 秒时间箱划分方案、SHA-256 行号指纹及原始公开数据集文件名与字节大小清单（原始 CSV 体积超过 8 GB，请按上述官方链接自行下载）。
-- **全部预训练模型权重**（`weights/` + Release `v1.0.0`）：轻量权重（GroupSpliceNet 三种子、四项消融、CE-MLP、RPM-Net、CADE）已直接保存在仓库 `weights/` 中；超过 50 MB 的两份冻结包（Baselines 62.77 MB 与 EFC 561.97 MB 压缩包 30.09 MB）托管于 GitHub Release `v1.0.0`，运行 `python scripts/download_release_weights.py` 即可自动下载并完成 SHA-256 校验。
-- **一键论文数据核验**：运行 `python scripts/verify_paper_tables.py` 可直接基于 `results/` 中的原始实验 JSON 复核论文全部核心表格数值。
 
 ---
 
