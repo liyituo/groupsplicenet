@@ -1,0 +1,116 @@
+{
+  "seed": 42,
+  "bundle": "/root/autodl-tmp/PGE-ProtoNet/FX1/groupsplicenet/weights/groupsplicenet/seed_42/freeze_bundle.pt",
+  "bundle_sha256": "c1854f88d1468e708dc7a42f8b32e4c3caf578d6f5ce80f006bfd05f599d58bf",
+  "feature_hash": "22325ade9b1f8ef92fd3a3e266a894fd210b416efba9c9e0969de473d3321933",
+  "validation_count": 2275491,
+  "validation_row_ids_sha256": "27364612dd45e34f6d2d559aad2d71779db70dccdfab67f2e90f8339d1a2404e",
+  "quantile": 0.95,
+  "minimum_predicted_class_support": 200,
+  "A": {
+    "score": "unknown_score",
+    "threshold": 129.51490783691406,
+    "comparison": ">",
+    "recomputed_validation_p95": 129.51490783691406
+  },
+  "B": {
+    "score": "unknown_score",
+    "threshold": 0.95,
+    "comparison": ">=",
+    "predicted_classes": {
+      "Benign": {
+        "validation_count": 1967354,
+        "global_fallback": false,
+        "raw_p95": 126.9111328125
+      },
+      "DDOS attack-HOIC": {
+        "validation_count": 104939,
+        "global_fallback": false,
+        "raw_p95": 245.69012451171875
+      },
+      "DDoS attacks-LOIC-HTTP": {
+        "validation_count": 95259,
+        "global_fallback": false,
+        "raw_p95": 80.34851837158203
+      },
+      "DoS attacks-GoldenEye": {
+        "validation_count": 6944,
+        "global_fallback": false,
+        "raw_p95": 264.0829772949219
+      },
+      "DoS attacks-Hulk": {
+        "validation_count": 73774,
+        "global_fallback": false,
+        "raw_p95": 331.8183288574219
+      },
+      "DoS attacks-SlowHTTPTest": {
+        "validation_count": 2567,
+        "global_fallback": false,
+        "raw_p95": 1.4705395698547363
+      },
+      "FTP-BruteForce": {
+        "validation_count": 6759,
+        "global_fallback": false,
+        "raw_p95": 1.9378576278686523
+      },
+      "SSH-Bruteforce": {
+        "validation_count": 17895,
+        "global_fallback": false,
+        "raw_p95": 137.1768798828125
+      }
+    }
+  },
+  "C": {
+    "score": "sum_prototype_distance",
+    "threshold": 0.95,
+    "comparison": ">=",
+    "predicted_classes": {
+      "Benign": {
+        "validation_count": 1967354,
+        "global_fallback": false,
+        "raw_p95": 4.0533366203308105
+      },
+      "DDOS attack-HOIC": {
+        "validation_count": 104939,
+        "global_fallback": false,
+        "raw_p95": 0.8680840730667114
+      },
+      "DDoS attacks-LOIC-HTTP": {
+        "validation_count": 95259,
+        "global_fallback": false,
+        "raw_p95": 4.5890398025512695
+      },
+      "DoS attacks-GoldenEye": {
+        "validation_count": 6944,
+        "global_fallback": false,
+        "raw_p95": 5.119328022003174
+      },
+      "DoS attacks-Hulk": {
+        "validation_count": 73774,
+        "global_fallback": false,
+        "raw_p95": 3.642246961593628
+      },
+      "DoS attacks-SlowHTTPTest": {
+        "validation_count": 2567,
+        "global_fallback": false,
+        "raw_p95": 2.7067620754241943
+      },
+      "FTP-BruteForce": {
+        "validation_count": 6759,
+        "global_fallback": false,
+        "raw_p95": 1.9088339805603027
+      },
+      "SSH-Bruteforce": {
+        "validation_count": 17895,
+        "global_fallback": false,
+        "raw_p95": 2.4633123874664307
+      }
+    }
+  },
+  "D": {
+    "score": "sum_prototype_distance",
+    "threshold": 4.027439117431641,
+    "comparison": ">",
+    "recomputed_validation_p95": 4.027439117431641
+  }
+}

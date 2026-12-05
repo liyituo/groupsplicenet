@@ -1,0 +1,149 @@
+# FX1 reproduction vs released results
+
+## 1. File-level coverage
+
+| experiment | reproduced file | status |
+|---|---|---|
+| GroupSpliceNet seed42 | `main_seed42/CICIDS2018_A_group_swap/seed_42/metrics.json` | OK |
+| GroupSpliceNet seed43 | `multiseed/CICIDS2018_A_group_swap/seed_43/metrics.json` | OK |
+| GroupSpliceNet seed44 | `multiseed/CICIDS2018_A_group_swap/seed_44/metrics.json` | OK |
+| General OOD baselines | `baselines/seed_42/metrics.json` | OK |
+| Calibration A-D audit | `calibration/seed_42_audit/metrics.json` | OK |
+| Ablation random_groups | `ablations/random_groups/seed_42/metrics.json` | OK |
+| Ablation no_compact | `ablations/no_compact/seed_42/metrics.json` | OK |
+| Ablation no_prototype_separation | `ablations/no_prototype_separation/seed_42/metrics.json` | OK |
+| Ablation no_group_swap | `ablations/no_group_swap/seed_42/metrics.json` | OK |
+| SOTA RPM-Net | `sota/rpmnet_seed42/metrics.json` | OK |
+| SOTA CADE | `sota/cade_seed42_cae250/metrics.json` | MISSING |
+| SOTA EFC | `sota/efc_seed42_frozen/metrics.json` | OK |
+| Transfer BC8 (2017+InSDN) | `transfer/bc8_metrics.json` | OK |
+| Transfer BC8 EFC | `transfer/bc8_efc_metrics.json` | MISSING |
+| Calibration freeze A-D | `calibration/seed_42_audit/calibration.json` | OK |
+| CICIDS2017 transfer eval | `transfer_2017/metrics.json` | MISSING |
+| GS42 vs reeval reference | `main_seed42/CICIDS2018_A_group_swap/seed_42/metrics.json` | OK |
+| CADE explanation eval | `sota/cade_seed42_cae250/metrics.json` | MISSING |
+
+## 2. Paper-table assertions on REPRODUCED numbers
+
+| metric | paper | reproduced | abs diff | verdict |
+|---|---|---|---|---|
+| GS42 pre-F1 | 0.8916 | 0.891614 | 1.44e-05 | PASS |
+| GS42 post-F1 | 0.8543 | 0.854309 | 9.05e-06 | PASS |
+| GS42 AUROC | 0.8617 | 0.861659 | 4.05e-05 | PASS |
+| GS42 AUPR-OUT | 0.5738 | 0.573753 | 4.68e-05 | PASS |
+| GS42 unk recall | 0.5808 | 0.580770 | 3.04e-05 | PASS |
+| GS42 known FRR | 0.0534 | 0.053438 | 3.78e-05 | PASS |
+| GS43 AUROC | 0.8831 | 0.883143 | 4.33e-05 | PASS |
+| GS43 AUPR-OUT | 0.3931 | 0.393109 | 9.06e-06 | PASS |
+| GS43 unk recall | 0.7470 | 0.746992 | 7.73e-06 | PASS |
+| GS44 AUROC | 0.8576 | 0.857574 | 2.65e-05 | PASS |
+| GS44 AUPR-OUT | 0.5292 | 0.529177 | 2.31e-05 | PASS |
+| GS44 unk recall | 0.5442 | 0.544159 | 4.08e-05 | PASS |
+| Deep kNN AUROC | 0.8609 | 0.860946 | 4.59e-05 | PASS |
+| Deep kNN AUPR-OUT | 0.1166 | 0.116616 | 1.57e-05 | PASS |
+| Deep kNN recall | 0.4151 | 0.415067 | 3.29e-05 | PASS |
+| RPM-Net pre-F1 | 0.8887 | 0.888696 | 4.24e-06 | PASS |
+| RPM-Net post-F1 | 0.8892 | 0.889207 | 7.33e-06 | PASS |
+| RPM-Net AUROC | 0.5600 | 0.560034 | 3.35e-05 | PASS |
+| RPM-Net AUPR-OUT | 0.0272 | 0.027245 | 4.52e-05 | PASS |
+| RPM-Net recall | 0.0015 | 0.001478 | 2.21e-05 | PASS |
+| RPM-Net FRR | 0.0067 | 0.006680 | 2.04e-05 | PASS |
+| CADE pre-F1 | 0.8647 | n/a | n/a | MISSING |
+| CADE post-F1 | 0.7762 | n/a | n/a | MISSING |
+| CADE AUROC | 0.6935 | n/a | n/a | MISSING |
+| CADE AUPR-OUT | 0.0395 | n/a | n/a | MISSING |
+| CADE recall | 0.0104 | n/a | n/a | MISSING |
+| CADE FRR | 0.0535 | n/a | n/a | MISSING |
+| EFC pre-F1 | 0.6188 | 0.618792 | 7.67e-06 | PASS |
+| EFC post-F1 | 0.6127 | 0.612747 | 4.73e-05 | PASS |
+| EFC AUROC | 0.5446 | 0.544572 | 2.78e-05 | PASS |
+| EFC AUPR-OUT | 0.0609 | 0.060916 | 1.55e-05 | PASS |
+| EFC recall | 0.3910 | 0.391043 | 4.26e-05 | PASS |
+| EFC FRR | 0.0489 | 0.048858 | 4.22e-05 | PASS |
+| Abl random_groups AUPR | 0.0618 | 0.061775 | 2.48e-05 | PASS |
+| Abl no_compact AUPR | 0.2987 | 0.298735 | 3.49e-05 | PASS |
+| Abl no_proto_sep AUPR | 0.5412 | 0.541183 | 1.74e-05 | PASS |
+| Abl no_group_swap AUPR | 0.3891 | 0.389149 | 4.88e-05 | PASS |
+| Strategy A auroc | 0.8617 | 0.861719 | 1.88e-05 | PASS |
+| Strategy A aupr_out | 0.5738 | 0.573751 | 4.87e-05 | PASS |
+| Strategy A unknown_recall | 0.5808 | 0.580770 | 3.04e-05 | PASS |
+| Strategy A known_rejection_rate | 0.0534 | 0.053438 | 3.78e-05 | PASS |
+| Strategy A known_macro_f1_post_rejection | 0.8543 | 0.854309 | 9.05e-06 | PASS |
+| Strategy B auroc | 0.8584 | 0.858446 | 4.59e-05 | PASS |
+| Strategy B aupr_out | 0.3597 | 0.359738 | 3.80e-05 | PASS |
+| Strategy B unknown_recall | 0.5865 | 0.586501 | 8.56e-07 | PASS |
+| Strategy B known_rejection_rate | 0.0497 | 0.049671 | 2.91e-05 | PASS |
+| Strategy B known_macro_f1_post_rejection | 0.8878 | 0.887797 | 3.50e-06 | PASS |
+| Strategy C auroc | 0.8797 | 0.879696 | 4.49e-06 | PASS |
+| Strategy C aupr_out | 0.5441 | 0.544051 | 4.91e-05 | PASS |
+| Strategy C unknown_recall | 0.7305 | 0.730522 | 2.18e-05 | PASS |
+| Strategy C known_rejection_rate | 0.0496 | 0.049636 | 3.55e-05 | PASS |
+| Strategy C known_macro_f1_post_rejection | 0.8970 | 0.896958 | 4.23e-05 | PASS |
+| Strategy D auroc | 0.8370 | n/a | n/a | MISSING |
+| Strategy D aupr_out | 0.4189 | n/a | n/a | MISSING |
+| Strategy D unknown_recall | 0.4011 | n/a | n/a | MISSING |
+| Strategy D known_rejection_rate | 0.0497 | n/a | n/a | MISSING |
+| Strategy D known_macro_f1_post_rejection | 0.8996 | n/a | n/a | MISSING |
+| CICIDS2017 R0 AUROC | 0.5039 | 0.503852 | 4.84e-05 | PASS |
+| CICIDS2017 R1B benign AUROC | 0.6912 | 0.691232 | 3.18e-05 | PASS |
+| CICIDS2017 R1B all-known AUROC | 0.6298 | 0.629764 | 3.60e-05 | PASS |
+| CICIDS2017 R1 AUROC | 0.6817 | 0.681655 | 4.49e-05 | PASS |
+| InSDN R0 AUROC | 0.5005 | 0.500474 | 2.59e-05 | PASS |
+| InSDN R1B benign AUROC | 0.7939 | 0.793894 | 6.02e-06 | PASS |
+| InSDN R1B all-known AUROC | 0.6239 | 0.623906 | 5.53e-06 | PASS |
+| InSDN R2 AUROC | 0.7879 | 0.787947 | 4.74e-05 | PASS |
+
+**54 PASS / 0 FAIL / 11 MISSING** (tolerance 0.0001)
+
+## 3. Exhaustive numeric-leaf diff (reproduced vs released JSON)
+
+| experiment | numeric leaves compared | max abs diff | mismatches > tol | missing keys |
+|---|---|---|---|---|
+| GroupSpliceNet seed42 | 174 | 0.000e+00 | 0 | 201 |
+| GroupSpliceNet seed43 | 174 | 0.000e+00 | 0 | 241 |
+| GroupSpliceNet seed44 | 174 | 0.000e+00 | 0 | 161 |
+| General OOD baselines | 170 | 0.000e+00 | 0 | 0 |
+| Calibration A-D audit | 103 | 0.000e+00 | 0 | 288 |
+| Ablation random_groups | 251 | 0.000e+00 | 0 | 0 |
+| Ablation no_compact | 184 | 0.000e+00 | 0 | 0 |
+| Ablation no_prototype_separation | 182 | 0.000e+00 | 0 | 0 |
+| Ablation no_group_swap | 179 | 0.000e+00 | 0 | 0 |
+| SOTA RPM-Net | 56 | 0.000e+00 | 0 | 0 |
+| SOTA CADE | - | - | - | not reproduced |
+| SOTA EFC | 39 | 0.000e+00 | 0 | 0 |
+| Transfer BC8 (2017+InSDN) | 6217 | 0.000e+00 | 0 | 963 |
+| Transfer BC8 EFC | - | - | - | not reproduced |
+| Calibration freeze A-D | 40 | 0.000e+00 | 0 | 2 |
+| CICIDS2017 transfer eval | - | - | - | not reproduced |
+| GS42 vs reeval reference | 174 | 4.192e-04 | 4 | 0 |
+| CADE explanation eval | - | - | - | not reproduced |
+
+### Mismatch detail
+
+**GroupSpliceNet seed42**
+- 201 keys absent from reproduced output, grouped: `history` x200, `val_reject_rate` x1
+
+**GroupSpliceNet seed43**
+- 241 keys absent from reproduced output, grouped: `history` x240, `val_reject_rate` x1
+
+**GroupSpliceNet seed44**
+- 161 keys absent from reproduced output, grouped: `history` x160, `val_reject_rate` x1
+
+**Calibration A-D audit**
+- 288 keys absent from reproduced output, grouped: `audit` x266, `rules` x20, `calibration` x2
+
+**Transfer BC8 (2017+InSDN)**
+- 963 keys absent from reproduced output, grouped: `cicids2017` x587, `insdn` x376
+
+**Calibration freeze A-D**
+- missing in reproduced: `D.recomputed_validation_p95`
+- missing in reproduced: `D.threshold`
+
+**GS42 vs reeval reference**
+- `scores.standardized_prototype_distance.infiltration_bootstrap.auroc`: released=0.516882 reproduced=0.516555 diff=3.272e-04
+- `scores.standardized_prototype_distance.infiltration_bootstrap.ci_high`: released=0.547959 reproduced=0.547540 diff=4.192e-04
+- `scores.standardized_prototype_distance.infiltration_bootstrap.ci_low`: released=0.487866 reproduced=0.487544 diff=3.218e-04
+- `scores.standardized_prototype_distance.per_unknown_class.Infilteration.auroc`: released=0.516882 reproduced=0.516555 diff=3.272e-04
+
+
+Written: /root/autodl-tmp/PGE-ProtoNet/FX1/repro_results/COMPARISON.md

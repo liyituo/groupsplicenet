@@ -1,0 +1,322 @@
+{
+  "identity": {
+    "split_version": "group-splice-time30-known-stratified-v2",
+    "feature_hash": "22325ade9b1f8ef92fd3a3e266a894fd210b416efba9c9e0969de473d3321933",
+    "train_row_ids_sha256": "33a651c00e815e796276bfa99330796ee3bdcb9de87261b92d2661ae4e8761bc",
+    "val_row_ids_sha256": "27364612dd45e34f6d2d559aad2d71779db70dccdfab67f2e90f8339d1a2404e",
+    "train_count": 10582682,
+    "val_count": 2275491
+  },
+  "methods": {
+    "Raw Mahalanobis": {
+      "overall": {
+        "method": "Raw Mahalanobis",
+        "auroc": 0.5059170707786571,
+        "aupr_unknown": 0.024732584400887395,
+        "known_rejection_rate_test": 0.048628404131911836,
+        "unknown_detection_rate_p95": 0.03316211588717671,
+        "known_macro_f1_pre_rejection": 0.7216685818606932,
+        "known_macro_f1_post_rejection": 0.7450935312878977,
+        "known_accuracy": 0.9445338341711319,
+        "val_rejection_rate": 0.04999975829392426,
+        "val_p95_threshold": 92.79647359254162,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "macro_auroc_four_unknown": 0.6140774313686665
+      },
+      "per_unknown_class": [
+        {
+          "method": "Raw Mahalanobis",
+          "unknown_class": "Bot",
+          "n_samples": 41670,
+          "auroc_vs_known": 0.4791522077179857,
+          "aupr_vs_known": 0.016430563839436165,
+          "unknown_detection_rate": 0.0026397888168946484
+        },
+        {
+          "method": "Raw Mahalanobis",
+          "unknown_class": "Infilteration",
+          "n_samples": 13669,
+          "auroc_vs_known": 0.5853855115007176,
+          "aupr_vs_known": 0.015429026881323103,
+          "unknown_detection_rate": 0.12210110468944327
+        },
+        {
+          "method": "Raw Mahalanobis",
+          "unknown_class": "Brute Force -Web",
+          "n_samples": 98,
+          "auroc_vs_known": 0.721931270834578,
+          "aupr_vs_known": 0.0007503805714477855,
+          "unknown_detection_rate": 0.3979591836734694
+        },
+        {
+          "method": "Raw Mahalanobis",
+          "unknown_class": "Brute Force -XSS",
+          "n_samples": 48,
+          "auroc_vs_known": 0.6698407354213851,
+          "aupr_vs_known": 0.00012154947298990948,
+          "unknown_detection_rate": 0.4583333333333333
+        }
+      ]
+    },
+    "CE-MLP + MSP": {
+      "overall": {
+        "method": "CE-MLP + MSP",
+        "auroc": 0.6083425894015267,
+        "aupr_unknown": 0.036516559135969476,
+        "known_rejection_rate_test": 0.04565563718720654,
+        "unknown_detection_rate_p95": 0.01600432549337659,
+        "known_macro_f1_pre_rejection": 0.8716168318084768,
+        "known_macro_f1_post_rejection": 0.679829491625859,
+        "known_accuracy": 0.9959909407280562,
+        "val_rejection_rate": 0.04999975829392426,
+        "val_p95_threshold": 7.87570132133597e-05,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "macro_auroc_four_unknown": 0.5780580401688564
+      },
+      "per_unknown_class": [
+        {
+          "method": "CE-MLP + MSP",
+          "unknown_class": "Bot",
+          "n_samples": 41670,
+          "auroc_vs_known": 0.6647954835462028,
+          "aupr_vs_known": 0.03662110326941817,
+          "unknown_detection_rate": 0.0183585313174946
+        },
+        {
+          "method": "CE-MLP + MSP",
+          "unknown_class": "Infilteration",
+          "n_samples": 13669,
+          "auroc_vs_known": 0.43639540676812627,
+          "aupr_vs_known": 0.00575469737589332,
+          "unknown_detection_rate": 0.008632672470553809
+        },
+        {
+          "method": "CE-MLP + MSP",
+          "unknown_class": "Brute Force -Web",
+          "n_samples": 98,
+          "auroc_vs_known": 0.5728395496518223,
+          "aupr_vs_known": 4.993444491433183e-05,
+          "unknown_detection_rate": 0.02040816326530612
+        },
+        {
+          "method": "CE-MLP + MSP",
+          "unknown_class": "Brute Force -XSS",
+          "n_samples": 48,
+          "auroc_vs_known": 0.6382017207092747,
+          "aupr_vs_known": 3.2244079490306866e-05,
+          "unknown_detection_rate": 0.0625
+        }
+      ]
+    },
+    "CE-MLP + MaxLogit": {
+      "overall": {
+        "method": "CE-MLP + MaxLogit",
+        "auroc": 0.42383994622383264,
+        "aupr_unknown": 0.020423502023969455,
+        "known_rejection_rate_test": 0.05014108158868696,
+        "unknown_detection_rate_p95": 0.031774353428854644,
+        "known_macro_f1_pre_rejection": 0.8716168318084768,
+        "known_macro_f1_post_rejection": 0.8679094807741089,
+        "known_accuracy": 0.9959909407280562,
+        "val_rejection_rate": 0.04999975829392426,
+        "val_p95_threshold": 68.89692687988281,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "macro_auroc_four_unknown": 0.5258381637483049
+      },
+      "per_unknown_class": [
+        {
+          "method": "CE-MLP + MaxLogit",
+          "unknown_class": "Bot",
+          "n_samples": 41670,
+          "auroc_vs_known": 0.35827698920560974,
+          "aupr_vs_known": 0.012940614532169865,
+          "unknown_detection_rate": 4.7996160307175425e-05
+        },
+        {
+          "method": "CE-MLP + MaxLogit",
+          "unknown_class": "Infilteration",
+          "n_samples": 13669,
+          "auroc_vs_known": 0.622107106906288,
+          "aupr_vs_known": 0.015147123821749138,
+          "unknown_detection_rate": 0.12758797278513426
+        },
+        {
+          "method": "CE-MLP + MaxLogit",
+          "unknown_class": "Brute Force -Web",
+          "n_samples": 98,
+          "auroc_vs_known": 0.5974548180648828,
+          "aupr_vs_known": 0.00012797772510047355,
+          "unknown_detection_rate": 0.17346938775510204
+        },
+        {
+          "method": "CE-MLP + MaxLogit",
+          "unknown_class": "Brute Force -XSS",
+          "n_samples": 48,
+          "auroc_vs_known": 0.5255137408164393,
+          "aupr_vs_known": 2.407894110326595e-05,
+          "unknown_detection_rate": 0.0
+        }
+      ]
+    },
+    "CE-MLP + Energy": {
+      "overall": {
+        "method": "CE-MLP + Energy",
+        "auroc": 0.4238391473945926,
+        "aupr_unknown": 0.020423476816245484,
+        "known_rejection_rate_test": 0.05014108158868696,
+        "unknown_detection_rate_p95": 0.031774353428854644,
+        "known_macro_f1_pre_rejection": 0.8716168318084768,
+        "known_macro_f1_post_rejection": 0.8679094807741089,
+        "known_accuracy": 0.9959909407280562,
+        "val_rejection_rate": 0.04999975829392426,
+        "val_p95_threshold": 68.89692687988281,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "macro_auroc_four_unknown": 0.5258368841039325
+      },
+      "per_unknown_class": [
+        {
+          "method": "CE-MLP + Energy",
+          "unknown_class": "Bot",
+          "n_samples": 41670,
+          "auroc_vs_known": 0.35827756843651815,
+          "aupr_vs_known": 0.012940626703502676,
+          "unknown_detection_rate": 4.7996160307175425e-05
+        },
+        {
+          "method": "CE-MLP + Energy",
+          "unknown_class": "Infilteration",
+          "n_samples": 13669,
+          "auroc_vs_known": 0.6221021021276844,
+          "aupr_vs_known": 0.015147075027097855,
+          "unknown_detection_rate": 0.12758797278513426
+        },
+        {
+          "method": "CE-MLP + Energy",
+          "unknown_class": "Brute Force -Web",
+          "n_samples": 98,
+          "auroc_vs_known": 0.5974544979014641,
+          "aupr_vs_known": 0.0001279777076805819,
+          "unknown_detection_rate": 0.17346938775510204
+        },
+        {
+          "method": "CE-MLP + Energy",
+          "unknown_class": "Brute Force -XSS",
+          "n_samples": 48,
+          "auroc_vs_known": 0.5255133679500636,
+          "aupr_vs_known": 2.4078928830330868e-05,
+          "unknown_detection_rate": 0.0
+        }
+      ]
+    },
+    "CE-MLP + Mahalanobis": {
+      "overall": {
+        "method": "CE-MLP + Mahalanobis",
+        "auroc": 0.5856645317194111,
+        "aupr_unknown": 0.0366110269970082,
+        "known_rejection_rate_test": 0.049345191404739544,
+        "unknown_detection_rate_p95": 0.03336036766693701,
+        "known_macro_f1_pre_rejection": 0.8716168318084768,
+        "known_macro_f1_post_rejection": 0.8673591726808985,
+        "known_accuracy": 0.9959909407280562,
+        "val_rejection_rate": 0.04999975829392426,
+        "val_p95_threshold": 284.73317055587955,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "macro_auroc_four_unknown": 0.6451316044082849
+      },
+      "per_unknown_class": [
+        {
+          "method": "CE-MLP + Mahalanobis",
+          "unknown_class": "Bot",
+          "n_samples": 41670,
+          "auroc_vs_known": 0.584916161689554,
+          "aupr_vs_known": 0.0284295104323682,
+          "unknown_detection_rate": 0.0023038156947444203
+        },
+        {
+          "method": "CE-MLP + Mahalanobis",
+          "unknown_class": "Infilteration",
+          "n_samples": 13669,
+          "auroc_vs_known": 0.5865649868278189,
+          "aupr_vs_known": 0.013175113154098092,
+          "unknown_detection_rate": 0.12385690248006438
+        },
+        {
+          "method": "CE-MLP + Mahalanobis",
+          "unknown_class": "Brute Force -Web",
+          "n_samples": 98,
+          "auroc_vs_known": 0.734982139616052,
+          "aupr_vs_known": 0.0004685617195697242,
+          "unknown_detection_rate": 0.40816326530612246
+        },
+        {
+          "method": "CE-MLP + Mahalanobis",
+          "unknown_class": "Brute Force -XSS",
+          "n_samples": 48,
+          "auroc_vs_known": 0.6740631294997146,
+          "aupr_vs_known": 0.00017066580810772588,
+          "unknown_detection_rate": 0.4583333333333333
+        }
+      ]
+    },
+    "CE-MLP + Deep kNN": {
+      "overall": {
+        "method": "CE-MLP + Deep kNN",
+        "auroc": 0.8609459473267004,
+        "aupr_unknown": 0.11661570874903628,
+        "known_rejection_rate_test": 0.04776445892945921,
+        "unknown_detection_rate_p95": 0.41506713526178246,
+        "known_macro_f1_pre_rejection": 0.8716168318084768,
+        "known_macro_f1_post_rejection": 0.8690383606202998,
+        "known_accuracy": 0.9959909407280562,
+        "val_rejection_rate": 0.04999975829392426,
+        "val_p95_threshold": 0.16393174013904346,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "macro_auroc_four_unknown": 0.8422964971953848
+      },
+      "per_unknown_class": [
+        {
+          "method": "CE-MLP + Deep kNN",
+          "unknown_class": "Bot",
+          "n_samples": 41670,
+          "auroc_vs_known": 0.9338477987378864,
+          "aupr_vs_known": 0.11834247907118768,
+          "unknown_detection_rate": 0.49640028797696184
+        },
+        {
+          "method": "CE-MLP + Deep kNN",
+          "unknown_class": "Infilteration",
+          "n_samples": 13669,
+          "auroc_vs_known": 0.6383447041667306,
+          "aupr_vs_known": 0.01212681479527016,
+          "unknown_detection_rate": 0.16519130880093644
+        },
+        {
+          "method": "CE-MLP + Deep kNN",
+          "unknown_class": "Brute Force -Web",
+          "n_samples": 98,
+          "auroc_vs_known": 0.8871733087423778,
+          "aupr_vs_known": 0.0003175812740809629,
+          "unknown_detection_rate": 0.6428571428571429
+        },
+        {
+          "method": "CE-MLP + Deep kNN",
+          "unknown_class": "Brute Force -XSS",
+          "n_samples": 48,
+          "auroc_vs_known": 0.9098201771345449,
+          "aupr_vs_known": 0.00016940594464152518,
+          "unknown_detection_rate": 0.5
+        }
+      ]
+    }
+  },
+  "main_split_and_preprocessor_match": true,
+  "main_best_epoch": 17,
+  "evaluated_before_main_freeze": false,
+  "known_f1_after_rejection": "rejected known samples count as false negatives"
+}

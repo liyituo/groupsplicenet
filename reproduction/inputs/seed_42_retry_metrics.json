@@ -1,0 +1,219 @@
+{
+  "calibration": {
+    "seed": 42,
+    "bundle": "/root/autodl-tmp/PGE-ProtoNet/LW4/CICIDS2018_A_group_swap/seed_42/freeze_bundle.pt",
+    "bundle_sha256": "c1854f88d1468e708dc7a42f8b32e4c3caf578d6f5ce80f006bfd05f599d58bf",
+    "feature_hash": "22325ade9b1f8ef92fd3a3e266a894fd210b416efba9c9e0969de473d3321933",
+    "validation_count": 2275491,
+    "validation_row_ids_sha256": "27364612dd45e34f6d2d559aad2d71779db70dccdfab67f2e90f8339d1a2404e",
+    "quantile": 0.95,
+    "minimum_predicted_class_support": 200,
+    "A": {
+      "score": "unknown_score",
+      "threshold": 129.51490783691406,
+      "comparison": ">",
+      "recomputed_validation_p95": 129.51490783691406
+    },
+    "B": {
+      "score": "unknown_score",
+      "threshold": 0.95,
+      "comparison": ">=",
+      "predicted_classes": {
+        "Benign": {
+          "validation_count": 1967354,
+          "global_fallback": false,
+          "raw_p95": 126.9111328125
+        },
+        "DDOS attack-HOIC": {
+          "validation_count": 104939,
+          "global_fallback": false,
+          "raw_p95": 245.69012451171875
+        },
+        "DDoS attacks-LOIC-HTTP": {
+          "validation_count": 95259,
+          "global_fallback": false,
+          "raw_p95": 80.34851837158203
+        },
+        "DoS attacks-GoldenEye": {
+          "validation_count": 6944,
+          "global_fallback": false,
+          "raw_p95": 264.0829772949219
+        },
+        "DoS attacks-Hulk": {
+          "validation_count": 73774,
+          "global_fallback": false,
+          "raw_p95": 331.8183288574219
+        },
+        "DoS attacks-SlowHTTPTest": {
+          "validation_count": 2567,
+          "global_fallback": false,
+          "raw_p95": 1.4705395698547363
+        },
+        "FTP-BruteForce": {
+          "validation_count": 6759,
+          "global_fallback": false,
+          "raw_p95": 1.9378576278686523
+        },
+        "SSH-Bruteforce": {
+          "validation_count": 17895,
+          "global_fallback": false,
+          "raw_p95": 137.1768798828125
+        }
+      }
+    },
+    "C": {
+      "score": "sum_prototype_distance",
+      "threshold": 0.95,
+      "comparison": ">=",
+      "predicted_classes": {
+        "Benign": {
+          "validation_count": 1967354,
+          "global_fallback": false,
+          "raw_p95": 4.0533366203308105
+        },
+        "DDOS attack-HOIC": {
+          "validation_count": 104939,
+          "global_fallback": false,
+          "raw_p95": 0.8680840730667114
+        },
+        "DDoS attacks-LOIC-HTTP": {
+          "validation_count": 95259,
+          "global_fallback": false,
+          "raw_p95": 4.5890398025512695
+        },
+        "DoS attacks-GoldenEye": {
+          "validation_count": 6944,
+          "global_fallback": false,
+          "raw_p95": 5.119328022003174
+        },
+        "DoS attacks-Hulk": {
+          "validation_count": 73774,
+          "global_fallback": false,
+          "raw_p95": 3.642246961593628
+        },
+        "DoS attacks-SlowHTTPTest": {
+          "validation_count": 2567,
+          "global_fallback": false,
+          "raw_p95": 2.7067620754241943
+        },
+        "FTP-BruteForce": {
+          "validation_count": 6759,
+          "global_fallback": false,
+          "raw_p95": 1.9088339805603027
+        },
+        "SSH-Bruteforce": {
+          "validation_count": 17895,
+          "global_fallback": false,
+          "raw_p95": 2.4633123874664307
+        }
+      }
+    }
+  },
+  "test_counts": {
+    "known": 2262875,
+    "unknown": 55485
+  },
+  "test_row_ids_sha256": {
+    "test": "fc05ac640f7c343843939f166986100ba0dd560d5b1137f1a16e7c2831b23267",
+    "unknown_test": "868a7cf56c67f30237379482af04639212b5e03c60507868a34df8c3f6e51fa3"
+  },
+  "known_macro_f1_pre_rejection": 0.8916143590887247,
+  "rules": {
+    "A": {
+      "validation_known_rejection_rate": 0.04999975829392426,
+      "known_rejection_rate": 0.05343777274484892,
+      "known_macro_f1_post_rejection": 0.8543090473468542,
+      "auroc": 0.8617187610922891,
+      "aupr_out": 0.5737512742832378,
+      "unknown_recall": 0.5807695773632513,
+      "macro_unknown_recall": 0.2526365023875917,
+      "macro_unknown_auroc": 0.7428183484713173,
+      "per_unknown_class": {
+        "Bot": {
+          "count": 41670,
+          "recall": 0.7583633309335254,
+          "auroc": 0.9752618447453995
+        },
+        "Infilteration": {
+          "count": 13669,
+          "recall": 0.04469968541956251,
+          "auroc": 0.516795130224074
+        },
+        "Brute Force -Web": {
+          "count": 98,
+          "recall": 0.04081632653061224,
+          "auroc": 0.7645873104807298
+        },
+        "Brute Force -XSS": {
+          "count": 48,
+          "recall": 0.16666666666666666,
+          "auroc": 0.7146291084350661
+        }
+      }
+    },
+    "B": {
+      "validation_known_rejection_rate": 0.0498520978549245,
+      "known_rejection_rate": 0.049670883279014526,
+      "known_macro_f1_post_rejection": 0.8877965026897287,
+      "auroc": 0.8584459097253367,
+      "aupr_out": 0.3597379762254632,
+      "unknown_recall": 0.5865008560872308,
+      "macro_unknown_recall": 0.2579978510786429,
+      "macro_unknown_auroc": 0.7397154811097877,
+      "per_unknown_class": {
+        "Bot": {
+          "count": 41670,
+          "recall": 0.759251259899208,
+          "auroc": 0.9709281420433943
+        },
+        "Infilteration": {
+          "count": 13669,
+          "recall": 0.06525715121808472,
+          "auroc": 0.5167450219166986
+        },
+        "Brute Force -Web": {
+          "count": 98,
+          "recall": 0.04081632653061224,
+          "auroc": 0.7658171415945266
+        },
+        "Brute Force -XSS": {
+          "count": 48,
+          "recall": 0.16666666666666666,
+          "auroc": 0.705371618884531
+        }
+      }
+    },
+    "C": {
+      "validation_known_rejection_rate": 0.049903954794811314,
+      "known_rejection_rate": 0.04963553002264818,
+      "known_macro_f1_post_rejection": 0.8969577426541921,
+      "auroc": 0.8796955106096382,
+      "aupr_out": 0.5440509190616349,
+      "unknown_recall": 0.730521762638551,
+      "macro_unknown_recall": 0.37801440745605325,
+      "macro_unknown_auroc": 0.7873616113971409,
+      "per_unknown_class": {
+        "Bot": {
+          "count": 41670,
+          "recall": 0.9539476841852652,
+          "auroc": 0.9884429715988959
+        },
+        "Infilteration": {
+          "count": 13669,
+          "recall": 0.05428341502670276,
+          "auroc": 0.5489037852659205
+        },
+        "Brute Force -Web": {
+          "count": 98,
+          "recall": 0.3163265306122449,
+          "auroc": 0.8228030758234908
+        },
+        "Brute Force -XSS": {
+          "count": 48,
+          "recall": 0.1875,
+          "auroc": 0.789296612900256
+        }
+      }
+    }
+  }
+}

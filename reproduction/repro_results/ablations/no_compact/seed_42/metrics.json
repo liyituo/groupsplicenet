@@ -1,0 +1,313 @@
+{
+  "known_accuracy": 0.9904342926586753,
+  "known_macro_f1_pre_rejection": 0.8958505303022221,
+  "known_macro_f1_post_rejection": 0.8644384676601531,
+  "historical_known_macro_f1_reference": 0.9164,
+  "known_reject_rate_test": 0.0542964149588466,
+  "thresholds": {
+    "standardized_prototype_distance": 47.5810661315918,
+    "sum_prototype_distance": 9.346290588378906,
+    "max_prototype_distance": 3.756312370300293,
+    "max_group_residual": 2.4318222999572754
+  },
+  "context_weight_rms": 0.0,
+  "scores": {
+    "standardized_prototype_distance": {
+      "overall": {
+        "available": true,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "auroc": 0.8414413828540759,
+        "aupr_unknown": 0.2987349027542544,
+        "known_rejection_rate": 0.0542964149588466,
+        "unknown_detection_rate": 0.3771289537712895,
+        "operating_threshold": 47.5810661315918,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "Bot": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 41670,
+          "auroc": 0.9396995155988249,
+          "aupr_unknown": 0.37018630571765204,
+          "known_rejection_rate": 0.0542964149588466,
+          "unknown_detection_rate": 0.4892488600911927,
+          "operating_threshold": 47.5810661315918,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -Web": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 98,
+          "auroc": 0.7739438631774866,
+          "aupr_unknown": 0.00012371587586623597,
+          "known_rejection_rate": 0.0542964149588466,
+          "unknown_detection_rate": 0.05102040816326531,
+          "operating_threshold": 47.5810661315918,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -XSS": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 48,
+          "auroc": 0.7920810040693071,
+          "aupr_unknown": 0.0002927639971618852,
+          "known_rejection_rate": 0.0542964149588466,
+          "unknown_detection_rate": 0.16666666666666666,
+          "operating_threshold": 47.5810661315918,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Infilteration": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 13669,
+          "auroc": 0.5425583382740976,
+          "aupr_unknown": 0.0069706627310589155,
+          "known_rejection_rate": 0.0542964149588466,
+          "unknown_detection_rate": 0.03840807666983686,
+          "operating_threshold": 47.5810661315918,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.7620706802799291,
+      "val_p95_threshold": 47.5810661315918,
+      "infiltration_bootstrap": {
+        "auroc": 0.5425583382740976,
+        "ci_low": 0.5226322831888482,
+        "ci_high": 0.5660315600896219
+      },
+      "infiltration_contribution": false
+    },
+    "sum_prototype_distance": {
+      "overall": {
+        "available": true,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "auroc": 0.8682046932556897,
+        "aupr_unknown": 0.43971546664326777,
+        "known_rejection_rate": 0.0504826824283268,
+        "unknown_detection_rate": 0.7601874380463188,
+        "operating_threshold": 9.346290588378906,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "Bot": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 41670,
+          "auroc": 0.981382433126943,
+          "aupr_unknown": 0.553214222008923,
+          "known_rejection_rate": 0.0504826824283268,
+          "unknown_detection_rate": 0.9838492920566355,
+          "operating_threshold": 9.346290588378906,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -Web": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 98,
+          "auroc": 0.5955235404662886,
+          "aupr_unknown": 0.00010667139014008736,
+          "known_rejection_rate": 0.0504826824283268,
+          "unknown_detection_rate": 0.20408163265306123,
+          "operating_threshold": 9.346290588378906,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -XSS": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 48,
+          "auroc": 0.7069220156880075,
+          "aupr_unknown": 7.047052183567518e-05,
+          "known_rejection_rate": 0.0504826824283268,
+          "unknown_detection_rate": 0.3125,
+          "operating_threshold": 9.346290588378906,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Infilteration": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 13669,
+          "auroc": 0.5257032594318171,
+          "aupr_unknown": 0.0071627547204237705,
+          "known_rejection_rate": 0.0504826824283268,
+          "unknown_detection_rate": 0.08391250274343405,
+          "operating_threshold": 9.346290588378906,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.702382812178264,
+      "val_p95_threshold": 9.346290588378906
+    },
+    "max_prototype_distance": {
+      "overall": {
+        "available": true,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "auroc": 0.6446441769743372,
+        "aupr_unknown": 0.04970341819122623,
+        "known_rejection_rate": 0.04995591890846821,
+        "unknown_detection_rate": 0.231522032981887,
+        "operating_threshold": 3.756312370300293,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "Bot": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 41670,
+          "auroc": 0.6815401249451168,
+          "aupr_unknown": 0.04922029408046674,
+          "known_rejection_rate": 0.04995591890846821,
+          "unknown_detection_rate": 0.2973842092632589,
+          "operating_threshold": 3.756312370300293,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -Web": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 98,
+          "auroc": 0.4342786594171447,
+          "aupr_unknown": 3.9961331481634905e-05,
+          "known_rejection_rate": 0.04995591890846821,
+          "unknown_detection_rate": 0.0,
+          "operating_threshold": 3.756312370300293,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -XSS": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 48,
+          "auroc": 0.5008433178662837,
+          "aupr_unknown": 2.2670853201251598e-05,
+          "known_rejection_rate": 0.04995591890846821,
+          "unknown_detection_rate": 0.041666666666666664,
+          "operating_threshold": 3.756312370300293,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Infilteration": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 13669,
+          "auroc": 0.5341799228237334,
+          "aupr_unknown": 0.006284212128821997,
+          "known_rejection_rate": 0.04995591890846821,
+          "unknown_detection_rate": 0.03306752505669764,
+          "operating_threshold": 3.756312370300293,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.5377105062630696,
+      "val_p95_threshold": 3.756312370300293
+    },
+    "max_group_residual": {
+      "overall": {
+        "available": true,
+        "n_known": 2262875,
+        "n_unknown": 55485,
+        "auroc": 0.27037913945219627,
+        "aupr_unknown": 0.0224388983053218,
+        "known_rejection_rate": 0.04849582942053803,
+        "unknown_detection_rate": 0.06693701000270344,
+        "operating_threshold": 2.4318222999572754,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "Bot": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 41670,
+          "auroc": 0.17735719705711392,
+          "aupr_unknown": 0.01865554594447614,
+          "known_rejection_rate": 0.04849582942053803,
+          "unknown_detection_rate": 0.06789056875449964,
+          "operating_threshold": 2.4318222999572754,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -Web": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 98,
+          "auroc": 0.6332428044962668,
+          "aupr_unknown": 6.556215806469009e-05,
+          "known_rejection_rate": 0.04849582942053803,
+          "unknown_detection_rate": 0.05102040816326531,
+          "operating_threshold": 2.4318222999572754,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Brute Force -XSS": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 48,
+          "auroc": 0.6571653685392844,
+          "aupr_unknown": 5.582856089819116e-05,
+          "known_rejection_rate": 0.04849582942053803,
+          "unknown_detection_rate": 0.16666666666666666,
+          "operating_threshold": 2.4318222999572754,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Infilteration": {
+          "available": true,
+          "n_known": 2262875,
+          "n_unknown": 13669,
+          "auroc": 0.549997104294729,
+          "aupr_unknown": 0.0067155758668188984,
+          "known_rejection_rate": 0.04849582942053803,
+          "unknown_detection_rate": 0.06379398639256713,
+          "operating_threshold": 2.4318222999572754,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.5044406185968485,
+      "val_p95_threshold": 2.4318222999572754
+    }
+  },
+  "unknown_detection_rate_primary": 0.3771289537712895,
+  "ablation": {
+    "variant": "no_compact",
+    "seed": 42,
+    "feature_permutation": null,
+    "group_dims": [
+      11,
+      16,
+      14,
+      7,
+      15,
+      8
+    ],
+    "reference_bundle": "/root/autodl-tmp/PGE-ProtoNet/LW4/CICIDS2018_A_group_swap/seed_42/freeze_bundle.pt",
+    "reference_bundle_sha256": "c1854f88d1468e708dc7a42f8b32e4c3caf578d6f5ce80f006bfd05f599d58bf",
+    "known_split_identity": {
+      "feature_hash": "22325ade9b1f8ef92fd3a3e266a894fd210b416efba9c9e0969de473d3321933",
+      "train_count": 10582682,
+      "val_count": 2275491,
+      "train_row_ids_sha256": "33a651c00e815e796276bfa99330796ee3bdcb9de87261b92d2661ae4e8761bc",
+      "val_row_ids_sha256": "27364612dd45e34f6d2d559aad2d71779db70dccdfab67f2e90f8339d1a2404e"
+    },
+    "cache_manifest_sha256": "6c4d3674395b466e11b1002e5ee1549ecd69159c0a6a5bc83cfae486b7698564",
+    "epochs": 30,
+    "patience": 8,
+    "batch_size": 512,
+    "learning_rate": 0.001,
+    "lambda_cls": 1.0,
+    "lambda_compact": 0.0,
+    "lambda_sep": 0.05,
+    "lambda_splice": 0.1,
+    "splice_margin": 0.5,
+    "conditional_predictor_trained": false,
+    "model_selection": "known-validation macro-F1",
+    "continuation": "calibration_from_best_checkpoint",
+    "exact_resume": false,
+    "source_checkpoint": "/root/autodl-tmp/PGE-ProtoNet/LW4/ablations/no_compact/seed_42_oom_20261108/model_best.pt",
+    "source_best_epoch": 13,
+    "source_best_val_macro_f1": 0.8947501644928204,
+    "reason": "Training already early-stopped; original crash was CUDA OOM during validation calibration. Optimizer/RNG were never saved."
+  },
+  "test_row_ids_sha256": {
+    "test": "fc05ac640f7c343843939f166986100ba0dd560d5b1137f1a16e7c2831b23267",
+    "unknown_test": "868a7cf56c67f30237379482af04639212b5e03c60507868a34df8c3f6e51fa3"
+  },
+  "best_epoch": 13,
+  "best_val_macro_f1": 0.8947501644928204
+}

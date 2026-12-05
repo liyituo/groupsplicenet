@@ -1,0 +1,1358 @@
+{
+  "task": "transfer_open_set_group_heldout",
+  "source": "CICIDS2018_Protocol_A_LW4",
+  "target": "CICIDS2017_known_group_test",
+  "known_2017_to_2018": {
+    "BENIGN": "Benign",
+    "DoS Hulk": "DoS attacks-Hulk",
+    "DoS GoldenEye": "DoS attacks-GoldenEye",
+    "DoS Slowhttptest": "DoS attacks-SlowHTTPTest",
+    "FTP-Patator": "FTP-BruteForce",
+    "SSH-Patator": "SSH-Bruteforce",
+    "DDoS": "DDoS attacks-LOIC-HTTP"
+  },
+  "protocol_unknown_2017": [
+    "Bot",
+    "Web Attack-Brute Force",
+    "Web Attack-XSS",
+    "Infiltration"
+  ],
+  "excluded_from_primary_2017": [
+    "PortScan",
+    "DoS slowloris",
+    "Heartbleed",
+    "Web Attack-Sql Injection"
+  ],
+  "split": {
+    "seed": 42,
+    "group_type": "source_file_plus_record_order_block_proxy",
+    "timestamp_available_in_all_files": false,
+    "proxy_block_rows": 1024,
+    "time_bin_seconds_requested": 30,
+    "caveat": "MachineLearningCSV 不含可验证会话 ID。即使使用时间分箱，也不能严格证明同一会话未跨训练/验证/测试；来源文件+连续记录块代理只能降低相邻重复流量泄漏风险。所有结果必须携带该限制说明。",
+    "group_overlap": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    },
+    "n_known_train": 1862908,
+    "n_known_val": 399452,
+    "n_known_test": 399464,
+    "known_test_not_used_for_fitting": true
+  },
+  "missing_features": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": [
+      "Protocol"
+    ],
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": [
+      "Protocol"
+    ],
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": [
+      "Protocol"
+    ],
+    "Monday-WorkingHours.pcap_ISCX.csv": [
+      "Protocol"
+    ],
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": [
+      "Protocol"
+    ],
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": [
+      "Protocol"
+    ],
+    "Tuesday-WorkingHours.pcap_ISCX.csv": [
+      "Protocol"
+    ],
+    "Wednesday-workingHours.pcap_ISCX.csv": [
+      "Protocol"
+    ]
+  },
+  "transform_report": {
+    "split": "cicids2017_group_test",
+    "n_samples": 568383,
+    "inf_values": 0,
+    "median_imputed_nan_values": 569517,
+    "negative_values_imputed_before_log1p": 12,
+    "negative_log1p_imputation_by_feature": {
+      "Flow Bytes/s": 12
+    }
+  },
+  "label_counts_scored": {
+    "BENIGN": 340956,
+    "DDoS": 19221,
+    "FTP-Patator": 1187,
+    "SSH-Patator": 882,
+    "DoS Slowhttptest": 1015,
+    "DoS Hulk": 34664,
+    "DoS GoldenEye": 1539,
+    "Bot": 1966,
+    "Infiltration": 36,
+    "Web Attack-Brute Force": 1507,
+    "Web Attack-XSS": 652,
+    "PortScan": 158930,
+    "Web Attack-Sql Injection": 21,
+    "DoS slowloris": 5796,
+    "Heartbleed": 11
+  },
+  "n_known_test": 399464,
+  "n_protocol_unknown": 4161,
+  "n_excluded": 164758,
+  "note": "不在 2017 上训练，也不用 2017 重拟合预处理或阈值。已知类只评组划分留出的测试组；训练组和验证组不打分。2017 CSV 没有 Timestamp，分组是来源文件加 1024 行记录块，不是 30 秒时间箱。主未知类只含 Bot、Web 暴力破解、XSS、Infiltration。PortScan、DoS slowloris、Heartbleed、SQLi 另报，不进入主 AUROC。DDoS 映射为 DDoS attacks-LOIC-HTTP。Protocol 列按 2018 训练集中位数填补。",
+  "group_splice": {
+    "method": "GroupSpliceNet",
+    "known": {
+      "accuracy": 0.815878276891034,
+      "macro_f1_all_eight": 0.21777124514912902,
+      "macro_f1_present_in_2017": 0.24888142302757602,
+      "per_class": {
+        "Benign": {
+          "precision": 0.871434360030418,
+          "recall": 0.9209106160325673,
+          "f1": 0.895489611704479,
+          "support": 340956
+        },
+        "DDOS attack-HOIC": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "DDoS attacks-LOIC-HTTP": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 19221
+        },
+        "DoS attacks-GoldenEye": {
+          "precision": 0.3731425426527243,
+          "recall": 0.4405458089668616,
+          "f1": 0.40405244338498214,
+          "support": 1539
+        },
+        "DoS attacks-Hulk": {
+          "precision": 0.5125823420690963,
+          "recall": 0.31202400184629586,
+          "f1": 0.38791356585672016,
+          "support": 34664
+        },
+        "DoS attacks-SlowHTTPTest": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1015
+        },
+        "FTP-BruteForce": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1187
+        },
+        "SSH-Bruteforce": {
+          "precision": 0.02898355351846859,
+          "recall": 0.4875283446712018,
+          "f1": 0.05471434024685074,
+          "support": 882
+        }
+      }
+    },
+    "open_set": {
+      "overall": {
+        "available": true,
+        "n_known": 399464,
+        "n_unknown": 4161,
+        "auroc": 0.503850400163472,
+        "aupr_unknown": 0.00984927966997851,
+        "known_rejection_rate": 0.15485250235315323,
+        "unknown_detection_rate": 0.0410958904109589,
+        "operating_threshold": 129.51490783691406,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "Bot": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 1966,
+          "auroc": 0.47099788627747957,
+          "aupr_unknown": 0.004471186473463708,
+          "known_rejection_rate": 0.15485250235315323,
+          "unknown_detection_rate": 0.0,
+          "operating_threshold": 129.51490783691406,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Infiltration": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 36,
+          "auroc": 0.49269027441215674,
+          "aupr_unknown": 9.21159455940964e-05,
+          "known_rejection_rate": 0.15485250235315323,
+          "unknown_detection_rate": 0.1388888888888889,
+          "operating_threshold": 129.51490783691406,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Web Attack-Brute Force": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 1507,
+          "auroc": 0.5433684405185231,
+          "aupr_unknown": 0.003942231401039802,
+          "known_rejection_rate": 0.15485250235315323,
+          "unknown_detection_rate": 0.0948905109489051,
+          "operating_threshold": 129.51490783691406,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Web Attack-XSS": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 652,
+          "auroc": 0.5121880075436054,
+          "aupr_unknown": 0.001686848205470249,
+          "known_rejection_rate": 0.15485250235315323,
+          "unknown_detection_rate": 0.0352760736196319,
+          "operating_threshold": 129.51490783691406,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.5048111521879413
+    },
+    "best_epoch": 17,
+    "best_val_macro_f1": 0.8905716846086604
+  },
+  "baselines": {
+    "mlp_best_epoch": 5,
+    "mlp_best_val_macro_f1": 0.8739452154763225,
+    "methods": {
+      "Raw Mahalanobis": {
+        "known": {
+          "accuracy": 0.30001451945607116,
+          "macro_f1_all_eight": 0.14324421379953822,
+          "macro_f1_present_in_2017": 0.16370767291375793,
+          "per_class": {
+            "Benign": {
+              "precision": 0.9187589423962682,
+              "recall": 0.27496803106559203,
+              "f1": 0.42326150456661205,
+              "support": 340956
+            },
+            "DDOS attack-HOIC": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "DDoS attacks-LOIC-HTTP": {
+              "precision": 0.4044418638409058,
+              "recall": 0.7247801883356745,
+              "f1": 0.5191741512316923,
+              "support": 19221
+            },
+            "DoS attacks-GoldenEye": {
+              "precision": 0.04543292102759277,
+              "recall": 0.9928525016244314,
+              "f1": 0.08688976713769868,
+              "support": 1539
+            },
+            "DoS attacks-Hulk": {
+              "precision": 0.059819737405368,
+              "recall": 0.29428225248096007,
+              "f1": 0.0994283430721321,
+              "support": 34664
+            },
+            "DoS attacks-SlowHTTPTest": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1015
+            },
+            "FTP-BruteForce": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1187
+            },
+            "SSH-Bruteforce": {
+              "precision": 0.008753310287666525,
+              "recall": 0.4909297052154195,
+              "f1": 0.01719994438817057,
+              "support": 882
+            }
+          }
+        },
+        "open_set": {
+          "overall": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 4161,
+            "auroc": 0.27333494161676763,
+            "aupr_unknown": 0.0065449287629456045,
+            "known_rejection_rate": 0.599360643261971,
+            "unknown_detection_rate": 0.21653448690218696,
+            "operating_threshold": 92.79647359254162,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "per_unknown_class": {
+            "Bot": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1966,
+              "auroc": 0.29885549688464536,
+              "aupr_unknown": 0.0031945261144150873,
+              "known_rejection_rate": 0.599360643261971,
+              "unknown_detection_rate": 0.3967446592065107,
+              "operating_threshold": 92.79647359254162,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Infiltration": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 36,
+              "auroc": 0.8100103444170744,
+              "aupr_unknown": 0.0022554149910094285,
+              "known_rejection_rate": 0.599360643261971,
+              "unknown_detection_rate": 0.9444444444444444,
+              "operating_threshold": 92.79647359254162,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-Brute Force": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1507,
+              "auroc": 0.23861302280424052,
+              "aupr_unknown": 0.0024021147921774815,
+              "known_rejection_rate": 0.599360643261971,
+              "unknown_detection_rate": 0.047113470471134705,
+              "operating_threshold": 92.79647359254162,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-XSS": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 652,
+              "auroc": 0.24700396844655276,
+              "aupr_unknown": 0.0010687139416154015,
+              "known_rejection_rate": 0.599360643261971,
+              "unknown_detection_rate": 0.024539877300613498,
+              "operating_threshold": 92.79647359254162,
+              "score_direction": "higher_is_more_unknown"
+            }
+          },
+          "macro_auroc": 0.3986207081381283
+        }
+      },
+      "CE-MLP + MSP": {
+        "known": {
+          "accuracy": 0.8041050007009393,
+          "macro_f1_all_eight": 0.23467096192977457,
+          "macro_f1_present_in_2017": 0.2681953850625995,
+          "per_class": {
+            "Benign": {
+              "precision": 0.9005925772542905,
+              "recall": 0.8674169100998369,
+              "f1": 0.8836934826518782,
+              "support": 340956
+            },
+            "DDOS attack-HOIC": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "DDoS attacks-LOIC-HTTP": {
+              "precision": 0.9782345828295043,
+              "recall": 0.08417876281150824,
+              "f1": 0.15501796407185628,
+              "support": 19221
+            },
+            "DoS attacks-GoldenEye": {
+              "precision": 0.08890057864281957,
+              "recall": 0.9883040935672515,
+              "f1": 0.16312741312741313,
+              "support": 1539
+            },
+            "DoS attacks-Hulk": {
+              "precision": 0.6176570170983579,
+              "recall": 0.631519732287099,
+              "f1": 0.6245114540838159,
+              "support": 34664
+            },
+            "DoS attacks-SlowHTTPTest": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1015
+            },
+            "FTP-BruteForce": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1187
+            },
+            "SSH-Bruteforce": {
+              "precision": 0.026917057902973395,
+              "recall": 0.4875283446712018,
+              "f1": 0.05101738150323308,
+              "support": 882
+            }
+          }
+        },
+        "open_set": {
+          "overall": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 4161,
+            "auroc": 0.33929074067638043,
+            "aupr_unknown": 0.009725120554784741,
+            "known_rejection_rate": 0.09919041515630946,
+            "unknown_detection_rate": 0.007930785868781542,
+            "operating_threshold": 7.87570132133597e-05,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "per_unknown_class": {
+            "Bot": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1966,
+              "auroc": 0.30818090811881205,
+              "aupr_unknown": 0.004872830539993342,
+              "known_rejection_rate": 0.09919041515630946,
+              "unknown_detection_rate": 0.0,
+              "operating_threshold": 7.87570132133597e-05,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Infiltration": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 36,
+              "auroc": 0.32413086313437783,
+              "aupr_unknown": 8.893163363083224e-05,
+              "known_rejection_rate": 0.09919041515630946,
+              "unknown_detection_rate": 0.027777777777777776,
+              "operating_threshold": 7.87570132133597e-05,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-Brute Force": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1507,
+              "auroc": 0.3782869277080791,
+              "aupr_unknown": 0.00338722058428574,
+              "known_rejection_rate": 0.09919041515630946,
+              "unknown_detection_rate": 0.0112806901128069,
+              "operating_threshold": 7.87570132133597e-05,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-XSS": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 652,
+              "auroc": 0.34380060653975714,
+              "aupr_unknown": 0.0015430898823457844,
+              "known_rejection_rate": 0.09919041515630946,
+              "unknown_detection_rate": 0.023006134969325152,
+              "operating_threshold": 7.87570132133597e-05,
+              "score_direction": "higher_is_more_unknown"
+            }
+          },
+          "macro_auroc": 0.33859982637525654
+        }
+      },
+      "CE-MLP + MaxLogit": {
+        "known": {
+          "accuracy": 0.8041050007009393,
+          "macro_f1_all_eight": 0.23467096192977457,
+          "macro_f1_present_in_2017": 0.2681953850625995,
+          "per_class": {
+            "Benign": {
+              "precision": 0.9005925772542905,
+              "recall": 0.8674169100998369,
+              "f1": 0.8836934826518782,
+              "support": 340956
+            },
+            "DDOS attack-HOIC": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "DDoS attacks-LOIC-HTTP": {
+              "precision": 0.9782345828295043,
+              "recall": 0.08417876281150824,
+              "f1": 0.15501796407185628,
+              "support": 19221
+            },
+            "DoS attacks-GoldenEye": {
+              "precision": 0.08890057864281957,
+              "recall": 0.9883040935672515,
+              "f1": 0.16312741312741313,
+              "support": 1539
+            },
+            "DoS attacks-Hulk": {
+              "precision": 0.6176570170983579,
+              "recall": 0.631519732287099,
+              "f1": 0.6245114540838159,
+              "support": 34664
+            },
+            "DoS attacks-SlowHTTPTest": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1015
+            },
+            "FTP-BruteForce": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1187
+            },
+            "SSH-Bruteforce": {
+              "precision": 0.026917057902973395,
+              "recall": 0.4875283446712018,
+              "f1": 0.05101738150323308,
+              "support": 882
+            }
+          }
+        },
+        "open_set": {
+          "overall": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 4161,
+            "auroc": 0.4028736544701214,
+            "aupr_unknown": 0.008151344247113277,
+            "known_rejection_rate": 0.07247962269441051,
+            "unknown_detection_rate": 0.007209805335255948,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "per_unknown_class": {
+            "Bot": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1966,
+              "auroc": 0.34737964309611297,
+              "aupr_unknown": 0.0034022189959849658,
+              "known_rejection_rate": 0.07247962269441051,
+              "unknown_detection_rate": 0.0,
+              "operating_threshold": 68.89692687988281,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Infiltration": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 36,
+              "auroc": 0.8893528439219666,
+              "aupr_unknown": 0.020612530096012455,
+              "known_rejection_rate": 0.07247962269441051,
+              "unknown_detection_rate": 0.8333333333333334,
+              "operating_threshold": 68.89692687988281,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-Brute Force": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1507,
+              "auroc": 0.42721839002817197,
+              "aupr_unknown": 0.003212712655816191,
+              "known_rejection_rate": 0.07247962269441051,
+              "unknown_detection_rate": 0.0,
+              "operating_threshold": 68.89692687988281,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-XSS": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 652,
+              "auroc": 0.4870768125300172,
+              "aupr_unknown": 0.0015784947414206915,
+              "known_rejection_rate": 0.07247962269441051,
+              "unknown_detection_rate": 0.0,
+              "operating_threshold": 68.89692687988281,
+              "score_direction": "higher_is_more_unknown"
+            }
+          },
+          "macro_auroc": 0.5377569223940671
+        }
+      },
+      "CE-MLP + Energy": {
+        "known": {
+          "accuracy": 0.8041050007009393,
+          "macro_f1_all_eight": 0.23467096192977457,
+          "macro_f1_present_in_2017": 0.2681953850625995,
+          "per_class": {
+            "Benign": {
+              "precision": 0.9005925772542905,
+              "recall": 0.8674169100998369,
+              "f1": 0.8836934826518782,
+              "support": 340956
+            },
+            "DDOS attack-HOIC": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "DDoS attacks-LOIC-HTTP": {
+              "precision": 0.9782345828295043,
+              "recall": 0.08417876281150824,
+              "f1": 0.15501796407185628,
+              "support": 19221
+            },
+            "DoS attacks-GoldenEye": {
+              "precision": 0.08890057864281957,
+              "recall": 0.9883040935672515,
+              "f1": 0.16312741312741313,
+              "support": 1539
+            },
+            "DoS attacks-Hulk": {
+              "precision": 0.6176570170983579,
+              "recall": 0.631519732287099,
+              "f1": 0.6245114540838159,
+              "support": 34664
+            },
+            "DoS attacks-SlowHTTPTest": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1015
+            },
+            "FTP-BruteForce": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1187
+            },
+            "SSH-Bruteforce": {
+              "precision": 0.026917057902973395,
+              "recall": 0.4875283446712018,
+              "f1": 0.05101738150323308,
+              "support": 882
+            }
+          }
+        },
+        "open_set": {
+          "overall": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 4161,
+            "auroc": 0.4030310445364729,
+            "aupr_unknown": 0.00815339794697129,
+            "known_rejection_rate": 0.07247711933991549,
+            "unknown_detection_rate": 0.007209805335255948,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "per_unknown_class": {
+            "Bot": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1966,
+              "auroc": 0.3476227231468806,
+              "aupr_unknown": 0.0034035058665316414,
+              "known_rejection_rate": 0.07247711933991549,
+              "unknown_detection_rate": 0.0,
+              "operating_threshold": 68.89692687988281,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Infiltration": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 36,
+              "auroc": 0.8893916459166393,
+              "aupr_unknown": 0.020612537646172303,
+              "known_rejection_rate": 0.07247711933991549,
+              "unknown_detection_rate": 0.8333333333333334,
+              "operating_threshold": 68.89692687988281,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-Brute Force": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1507,
+              "auroc": 0.42730476821688246,
+              "aupr_unknown": 0.003213225587914743,
+              "known_rejection_rate": 0.07247711933991549,
+              "unknown_detection_rate": 0.0,
+              "operating_threshold": 68.89692687988281,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-XSS": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 652,
+              "auroc": 0.48714649946879746,
+              "aupr_unknown": 0.0015787517939533095,
+              "known_rejection_rate": 0.07247711933991549,
+              "unknown_detection_rate": 0.0,
+              "operating_threshold": 68.89692687988281,
+              "score_direction": "higher_is_more_unknown"
+            }
+          },
+          "macro_auroc": 0.5378664091873
+        }
+      },
+      "CE-MLP + Mahalanobis": {
+        "known": {
+          "accuracy": 0.8041050007009393,
+          "macro_f1_all_eight": 0.23467096192977457,
+          "macro_f1_present_in_2017": 0.2681953850625995,
+          "per_class": {
+            "Benign": {
+              "precision": 0.9005925772542905,
+              "recall": 0.8674169100998369,
+              "f1": 0.8836934826518782,
+              "support": 340956
+            },
+            "DDOS attack-HOIC": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "DDoS attacks-LOIC-HTTP": {
+              "precision": 0.9782345828295043,
+              "recall": 0.08417876281150824,
+              "f1": 0.15501796407185628,
+              "support": 19221
+            },
+            "DoS attacks-GoldenEye": {
+              "precision": 0.08890057864281957,
+              "recall": 0.9883040935672515,
+              "f1": 0.16312741312741313,
+              "support": 1539
+            },
+            "DoS attacks-Hulk": {
+              "precision": 0.6176570170983579,
+              "recall": 0.631519732287099,
+              "f1": 0.6245114540838159,
+              "support": 34664
+            },
+            "DoS attacks-SlowHTTPTest": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1015
+            },
+            "FTP-BruteForce": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1187
+            },
+            "SSH-Bruteforce": {
+              "precision": 0.026917057902973395,
+              "recall": 0.4875283446712018,
+              "f1": 0.05101738150323308,
+              "support": 882
+            }
+          }
+        },
+        "open_set": {
+          "overall": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 4161,
+            "auroc": 0.4481513543457052,
+            "aupr_unknown": 0.008626138873852045,
+            "known_rejection_rate": 0.18241944205235014,
+            "unknown_detection_rate": 0.014659937515020427,
+            "operating_threshold": 284.73317055587955,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "per_unknown_class": {
+            "Bot": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1966,
+              "auroc": 0.4029103512949468,
+              "aupr_unknown": 0.003747913780250133,
+              "known_rejection_rate": 0.18241944205235014,
+              "unknown_detection_rate": 0.01627670396744659,
+              "operating_threshold": 284.73317055587955,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Infiltration": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 36,
+              "auroc": 0.880675591403592,
+              "aupr_unknown": 0.006797553455054808,
+              "known_rejection_rate": 0.18241944205235014,
+              "unknown_detection_rate": 0.8055555555555556,
+              "operating_threshold": 284.73317055587955,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-Brute Force": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1507,
+              "auroc": 0.4697958469392118,
+              "aupr_unknown": 0.003441247003303532,
+              "known_rejection_rate": 0.18241944205235014,
+              "unknown_detection_rate": 0.0,
+              "operating_threshold": 284.73317055587955,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-XSS": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 652,
+              "auroc": 0.5106585462556635,
+              "aupr_unknown": 0.0016408509526788955,
+              "known_rejection_rate": 0.18241944205235014,
+              "unknown_detection_rate": 0.0,
+              "operating_threshold": 284.73317055587955,
+              "score_direction": "higher_is_more_unknown"
+            }
+          },
+          "macro_auroc": 0.5660100839733535
+        }
+      },
+      "CE-MLP + Deep kNN": {
+        "known": {
+          "accuracy": 0.8041050007009393,
+          "macro_f1_all_eight": 0.23467096192977457,
+          "macro_f1_present_in_2017": 0.2681953850625995,
+          "per_class": {
+            "Benign": {
+              "precision": 0.9005925772542905,
+              "recall": 0.8674169100998369,
+              "f1": 0.8836934826518782,
+              "support": 340956
+            },
+            "DDOS attack-HOIC": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "DDoS attacks-LOIC-HTTP": {
+              "precision": 0.9782345828295043,
+              "recall": 0.08417876281150824,
+              "f1": 0.15501796407185628,
+              "support": 19221
+            },
+            "DoS attacks-GoldenEye": {
+              "precision": 0.08890057864281957,
+              "recall": 0.9883040935672515,
+              "f1": 0.16312741312741313,
+              "support": 1539
+            },
+            "DoS attacks-Hulk": {
+              "precision": 0.6176570170983579,
+              "recall": 0.631519732287099,
+              "f1": 0.6245114540838159,
+              "support": 34664
+            },
+            "DoS attacks-SlowHTTPTest": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1015
+            },
+            "FTP-BruteForce": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 1187
+            },
+            "SSH-Bruteforce": {
+              "precision": 0.026917057902973395,
+              "recall": 0.4875283446712018,
+              "f1": 0.05101738150323308,
+              "support": 882
+            }
+          }
+        },
+        "open_set": {
+          "overall": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 4161,
+            "auroc": 0.485993753860406,
+            "aupr_unknown": 0.00959732905583632,
+            "known_rejection_rate": 0.8662282458494382,
+            "unknown_detection_rate": 0.8048546022590723,
+            "operating_threshold": 0.16393174013904346,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "per_unknown_class": {
+            "Bot": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1966,
+              "auroc": 0.3080235335797578,
+              "aupr_unknown": 0.003290034116450444,
+              "known_rejection_rate": 0.8662282458494382,
+              "unknown_detection_rate": 0.6770091556459817,
+              "operating_threshold": 0.16393174013904346,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Infiltration": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 36,
+              "auroc": 0.1948234940375659,
+              "aupr_unknown": 5.459984493202941e-05,
+              "known_rejection_rate": 0.8662282458494382,
+              "unknown_detection_rate": 0.5833333333333334,
+              "operating_threshold": 0.16393174013904346,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-Brute Force": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 1507,
+              "auroc": 0.632224370437408,
+              "aupr_unknown": 0.005446228271966086,
+              "known_rejection_rate": 0.8662282458494382,
+              "unknown_detection_rate": 0.9077637690776377,
+              "operating_threshold": 0.16393174013904346,
+              "score_direction": "higher_is_more_unknown"
+            },
+            "Web Attack-XSS": {
+              "available": true,
+              "n_known": 399464,
+              "n_unknown": 652,
+              "auroc": 0.7007208140503366,
+              "aupr_unknown": 0.002810752018917421,
+              "known_rejection_rate": 0.8662282458494382,
+              "unknown_detection_rate": 0.9647239263803681,
+              "operating_threshold": 0.16393174013904346,
+              "score_direction": "higher_is_more_unknown"
+            }
+          },
+          "macro_auroc": 0.45894805302626707
+        }
+      }
+    }
+  },
+  "excluded_open_set": {
+    "classes": [
+      "PortScan",
+      "DoS slowloris",
+      "Heartbleed",
+      "Web Attack-Sql Injection"
+    ],
+    "group_splice": {
+      "overall": {
+        "available": true,
+        "n_known": 399464,
+        "n_unknown": 164758,
+        "auroc": 0.517738956360921,
+        "aupr_unknown": 0.2758617486174958,
+        "known_rejection_rate": 0.15485250235315323,
+        "unknown_detection_rate": 0.0162784204712366,
+        "operating_threshold": 129.51490783691406,
+        "score_direction": "higher_is_more_unknown"
+      },
+      "per_unknown_class": {
+        "DoS slowloris": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 5796,
+          "auroc": 0.6244056217526103,
+          "aupr_unknown": 0.017870492808154788,
+          "known_rejection_rate": 0.15485250235315323,
+          "unknown_detection_rate": 0.2096273291925466,
+          "operating_threshold": 129.51490783691406,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Heartbleed": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 11,
+          "auroc": 0.5910039908022204,
+          "aupr_unknown": 3.584449251495527e-05,
+          "known_rejection_rate": 0.15485250235315323,
+          "unknown_detection_rate": 0.09090909090909091,
+          "operating_threshold": 129.51490783691406,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "PortScan": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 158930,
+          "auroc": 0.5138185954902844,
+          "aupr_unknown": 0.2685027682865808,
+          "known_rejection_rate": 0.15485250235315323,
+          "unknown_detection_rate": 0.009167558044422073,
+          "operating_threshold": 129.51490783691406,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "Web Attack-Sql Injection": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 21,
+          "auroc": 0.7090268221321332,
+          "aupr_unknown": 0.00012898848435642172,
+          "known_rejection_rate": 0.15485250235315323,
+          "unknown_detection_rate": 0.42857142857142855,
+          "operating_threshold": 129.51490783691406,
+          "score_direction": "higher_is_more_unknown"
+        }
+      },
+      "macro_auroc": 0.609563757544312
+    },
+    "baselines": {
+      "Raw Mahalanobis": {
+        "overall": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 164758,
+          "auroc": 0.33709353053819485,
+          "aupr_unknown": 0.21818959133822494,
+          "known_rejection_rate": 0.599360643261971,
+          "unknown_detection_rate": 0.37743842484128237,
+          "operating_threshold": 92.79647359254162,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "per_unknown_class": {
+          "DoS slowloris": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 5796,
+            "auroc": 0.6700100572655557,
+            "aupr_unknown": 0.033399504735355905,
+            "known_rejection_rate": 0.599360643261971,
+            "unknown_detection_rate": 0.7142857142857143,
+            "operating_threshold": 92.79647359254162,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Heartbleed": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 11,
+            "auroc": 0.9964065484112347,
+            "aupr_unknown": 0.005947981888008401,
+            "known_rejection_rate": 0.599360643261971,
+            "unknown_detection_rate": 1.0,
+            "operating_threshold": 92.79647359254162,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "PortScan": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 158930,
+            "auroc": 0.3249402811262719,
+            "aupr_unknown": 0.2112710702046998,
+            "known_rejection_rate": 0.599360643261971,
+            "unknown_detection_rate": 0.3651607625998867,
+            "operating_threshold": 92.79647359254162,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Web Attack-Sql Injection": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 21,
+            "auroc": 0.08372671761112271,
+            "aupr_unknown": 2.9202504726099927e-05,
+            "known_rejection_rate": 0.599360643261971,
+            "unknown_detection_rate": 0.0,
+            "operating_threshold": 92.79647359254162,
+            "score_direction": "higher_is_more_unknown"
+          }
+        },
+        "macro_auroc": 0.5187709011035462
+      },
+      "CE-MLP + MSP": {
+        "overall": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 164758,
+          "auroc": 0.6370047982372589,
+          "aupr_unknown": 0.5980820566485683,
+          "known_rejection_rate": 0.09919041515630946,
+          "unknown_detection_rate": 0.4823802182595079,
+          "operating_threshold": 7.87570132133597e-05,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "per_unknown_class": {
+          "DoS slowloris": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 5796,
+            "auroc": 0.3213950093746739,
+            "aupr_unknown": 0.013871834042692007,
+            "known_rejection_rate": 0.09919041515630946,
+            "unknown_detection_rate": 0.0012077294685990338,
+            "operating_threshold": 7.87570132133597e-05,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Heartbleed": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 11,
+            "auroc": 0.30632297278352993,
+            "aupr_unknown": 2.7536141185305714e-05,
+            "known_rejection_rate": 0.09919041515630946,
+            "unknown_detection_rate": 0.0,
+            "operating_threshold": 7.87570132133597e-05,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "PortScan": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 158930,
+            "auroc": 0.6485516167546977,
+            "aupr_unknown": 0.6054102549986219,
+            "known_rejection_rate": 0.09919041515630946,
+            "unknown_detection_rate": 0.5000251683130938,
+            "operating_threshold": 7.87570132133597e-05,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Web Attack-Sql Injection": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 21,
+            "auroc": 0.5310985768548904,
+            "aupr_unknown": 5.588906295731138e-05,
+            "known_rejection_rate": 0.09919041515630946,
+            "unknown_detection_rate": 0.0,
+            "operating_threshold": 7.87570132133597e-05,
+            "score_direction": "higher_is_more_unknown"
+          }
+        },
+        "macro_auroc": 0.451842043941948
+      },
+      "CE-MLP + MaxLogit": {
+        "overall": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 164758,
+          "auroc": 0.26325982136897635,
+          "aupr_unknown": 0.20157230879776342,
+          "known_rejection_rate": 0.07247962269441051,
+          "unknown_detection_rate": 0.006846405030408235,
+          "operating_threshold": 68.89692687988281,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "per_unknown_class": {
+          "DoS slowloris": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 5796,
+            "auroc": 0.42029419750277663,
+            "aupr_unknown": 0.023784903815287396,
+            "known_rejection_rate": 0.07247962269441051,
+            "unknown_detection_rate": 0.19133885438233264,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Heartbleed": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 11,
+            "auroc": 0.9901440657754117,
+            "aupr_unknown": 0.0015525179694137333,
+            "known_rejection_rate": 0.07247962269441051,
+            "unknown_detection_rate": 1.0,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "PortScan": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 158930,
+            "auroc": 0.2575151269775053,
+            "aupr_unknown": 0.19597337726833106,
+            "known_rejection_rate": 0.07247962269441051,
+            "unknown_detection_rate": 5.033662618762977e-05,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Web Attack-Sql Injection": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 21,
+            "auroc": 0.017417386917517097,
+            "aupr_unknown": 2.7807933544208727e-05,
+            "known_rejection_rate": 0.07247962269441051,
+            "unknown_detection_rate": 0.0,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          }
+        },
+        "macro_auroc": 0.4213426942933027
+      },
+      "CE-MLP + Energy": {
+        "overall": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 164758,
+          "auroc": 0.2604320797999425,
+          "aupr_unknown": 0.2008658890357068,
+          "known_rejection_rate": 0.07247711933991549,
+          "unknown_detection_rate": 0.006846405030408235,
+          "operating_threshold": 68.89692687988281,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "per_unknown_class": {
+          "DoS slowloris": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 5796,
+            "auroc": 0.4204141857542523,
+            "aupr_unknown": 0.023787656533506084,
+            "known_rejection_rate": 0.07247711933991549,
+            "unknown_detection_rate": 0.19133885438233264,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Heartbleed": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 11,
+            "auroc": 0.9901440657754119,
+            "aupr_unknown": 0.0015525179694137333,
+            "known_rejection_rate": 0.07247711933991549,
+            "unknown_detection_rate": 1.0,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "PortScan": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 158930,
+            "auroc": 0.25457931555201485,
+            "aupr_unknown": 0.19524818025176235,
+            "known_rejection_rate": 0.07247711933991549,
+            "unknown_detection_rate": 5.033662618762977e-05,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Web Attack-Sql Injection": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 21,
+            "auroc": 0.017417982954301626,
+            "aupr_unknown": 2.7807938379216345e-05,
+            "known_rejection_rate": 0.07247711933991549,
+            "unknown_detection_rate": 0.0,
+            "operating_threshold": 68.89692687988281,
+            "score_direction": "higher_is_more_unknown"
+          }
+        },
+        "macro_auroc": 0.42063888750899514
+      },
+      "CE-MLP + Mahalanobis": {
+        "overall": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 164758,
+          "auroc": 0.11152205956916973,
+          "aupr_unknown": 0.17444260623090346,
+          "known_rejection_rate": 0.18241944205235014,
+          "unknown_detection_rate": 0.019616649874361184,
+          "operating_threshold": 284.73317055587955,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "per_unknown_class": {
+          "DoS slowloris": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 5796,
+            "auroc": 0.7130792369262735,
+            "aupr_unknown": 0.041034311798485115,
+            "known_rejection_rate": 0.18241944205235014,
+            "unknown_detection_rate": 0.5541752933057281,
+            "operating_threshold": 284.73317055587955,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Heartbleed": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 11,
+            "auroc": 0.9979563524213355,
+            "aupr_unknown": 0.03250011463332092,
+            "known_rejection_rate": 0.18241944205235014,
+            "unknown_detection_rate": 1.0,
+            "operating_threshold": 284.73317055587955,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "PortScan": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 158930,
+            "auroc": 0.08952826358515276,
+            "aupr_unknown": 0.16798698710599863,
+            "known_rejection_rate": 0.18241944205235014,
+            "unknown_detection_rate": 5.6628704461083496e-05,
+            "operating_threshold": 284.73317055587955,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Web Attack-Sql Injection": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 21,
+            "auroc": 0.06856103845820066,
+            "aupr_unknown": 2.889303267994558e-05,
+            "known_rejection_rate": 0.18241944205235014,
+            "unknown_detection_rate": 0.0,
+            "operating_threshold": 284.73317055587955,
+            "score_direction": "higher_is_more_unknown"
+          }
+        },
+        "macro_auroc": 0.4672812228477406
+      },
+      "CE-MLP + Deep kNN": {
+        "overall": {
+          "available": true,
+          "n_known": 399464,
+          "n_unknown": 164758,
+          "auroc": 0.5523988521152412,
+          "aupr_unknown": 0.37558055520341566,
+          "known_rejection_rate": 0.8662282458494382,
+          "unknown_detection_rate": 0.9891477196858423,
+          "operating_threshold": 0.16393174013904346,
+          "score_direction": "higher_is_more_unknown"
+        },
+        "per_unknown_class": {
+          "DoS slowloris": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 5796,
+            "auroc": 0.47462142749545255,
+            "aupr_unknown": 0.012860024686226436,
+            "known_rejection_rate": 0.8662282458494382,
+            "unknown_detection_rate": 0.7122153209109731,
+            "operating_threshold": 0.16393174013904346,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Heartbleed": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 11,
+            "auroc": 0.4934760306082878,
+            "aupr_unknown": 2.8823907930230556e-05,
+            "known_rejection_rate": 0.8662282458494382,
+            "unknown_detection_rate": 1.0,
+            "operating_threshold": 0.16393174013904346,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "PortScan": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 158930,
+            "auroc": 0.5552985331496285,
+            "aupr_unknown": 0.3732030078915015,
+            "known_rejection_rate": 0.8662282458494382,
+            "unknown_detection_rate": 0.9993519159378342,
+            "operating_threshold": 0.16393174013904346,
+            "score_direction": "higher_is_more_unknown"
+          },
+          "Web Attack-Sql Injection": {
+            "available": true,
+            "n_known": 399464,
+            "n_unknown": 21,
+            "auroc": 0.10477015391100263,
+            "aupr_unknown": 2.963548107197349e-05,
+            "known_rejection_rate": 0.8662282458494382,
+            "unknown_detection_rate": 0.19047619047619047,
+            "operating_threshold": 0.16393174013904346,
+            "score_direction": "higher_is_more_unknown"
+          }
+        },
+        "macro_auroc": 0.4070415362910929
+      }
+    }
+  }
+}

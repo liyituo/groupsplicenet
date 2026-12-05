@@ -1,0 +1,42 @@
+{
+  "method": "distance_mm1",
+  "n_explained": 198,
+  "original_distance_mean": 0.0943965822097597,
+  "original_distance_std": 0.45582913420125076,
+  "perturbed_distance_mean": 0.037793686512952764,
+  "perturbed_distance_std": 0.05802711874921127,
+  "important_features_mean": 8.853535353535353,
+  "important_features_std": 8.548362866847405,
+  "crossing_success_count": 142,
+  "crossing_success_ratio": 0.7171717171717171,
+  "per_unknown_class": {
+    "Bot": {
+      "n": 50,
+      "orig_dist_mean": 0.04586682059381901,
+      "pert_dist_mean": 0.03397582130234423,
+      "important_features_mean": 4.8,
+      "crossing_success_ratio": 0.7
+    },
+    "Brute Force -Web": {
+      "n": 50,
+      "orig_dist_mean": 0.031089463891163138,
+      "pert_dist_mean": 0.0356523632069802,
+      "important_features_mean": 12.9,
+      "crossing_success_ratio": 0.7
+    },
+    "Brute Force -XSS": {
+      "n": 48,
+      "orig_dist_mean": 0.027616357757897208,
+      "pert_dist_mean": 0.032026917402613826,
+      "important_features_mean": 12.666666666666666,
+      "crossing_success_ratio": 0.8125
+    },
+    "Infilteration": {
+      "n": 50,
+      "orig_dist_mean": 0.270342477618085,
+      "pert_dist_mean": 0.04928897337545919,
+      "important_features_mean": 5.2,
+      "crossing_success_ratio": 0.66
+    }
+  }
+}

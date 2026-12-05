@@ -1,0 +1,399 @@
+{
+  "paper_assertions": {
+    "pass": 65,
+    "fail": 0,
+    "missing": 0
+  },
+  "rows": [
+    {
+      "label": "GS42 pre-F1",
+      "paper": 0.8916,
+      "reproduced": 0.8916143590887247,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS42 post-F1",
+      "paper": 0.8543,
+      "reproduced": 0.8543090473468542,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS42 AUROC",
+      "paper": 0.8617,
+      "reproduced": 0.8616594837653399,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS42 AUPR-OUT",
+      "paper": 0.5738,
+      "reproduced": 0.5737531525788235,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS42 unk recall",
+      "paper": 0.5808,
+      "reproduced": 0.5807695773632513,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS42 known FRR",
+      "paper": 0.0534,
+      "reproduced": 0.05343777274484892,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS43 AUROC",
+      "paper": 0.8831,
+      "reproduced": 0.8831432509729255,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS43 AUPR-OUT",
+      "paper": 0.3931,
+      "reproduced": 0.39310905590278505,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS43 unk recall",
+      "paper": 0.747,
+      "reproduced": 0.7469922702904874,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS44 AUROC",
+      "paper": 0.8576,
+      "reproduced": 0.8575735200372009,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS44 AUPR-OUT",
+      "paper": 0.5292,
+      "reproduced": 0.5291769118815383,
+      "verdict": "PASS"
+    },
+    {
+      "label": "GS44 unk recall",
+      "paper": 0.5442,
+      "reproduced": 0.5441592434668806,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Deep kNN AUROC",
+      "paper": 0.8609,
+      "reproduced": 0.8609459473267004,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Deep kNN AUPR-OUT",
+      "paper": 0.1166,
+      "reproduced": 0.11661570874903628,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Deep kNN recall",
+      "paper": 0.4151,
+      "reproduced": 0.41506713526178246,
+      "verdict": "PASS"
+    },
+    {
+      "label": "RPM-Net pre-F1",
+      "paper": 0.8887,
+      "reproduced": 0.8886957577065129,
+      "verdict": "PASS"
+    },
+    {
+      "label": "RPM-Net post-F1",
+      "paper": 0.8892,
+      "reproduced": 0.8892073332850863,
+      "verdict": "PASS"
+    },
+    {
+      "label": "RPM-Net AUROC",
+      "paper": 0.56,
+      "reproduced": 0.5600335480285228,
+      "verdict": "PASS"
+    },
+    {
+      "label": "RPM-Net AUPR-OUT",
+      "paper": 0.0272,
+      "reproduced": 0.027245248525513754,
+      "verdict": "PASS"
+    },
+    {
+      "label": "RPM-Net recall",
+      "paper": 0.0015,
+      "reproduced": 0.001477876903667658,
+      "verdict": "PASS"
+    },
+    {
+      "label": "RPM-Net FRR",
+      "paper": 0.0067,
+      "reproduced": 0.006679555874716898,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CADE pre-F1",
+      "paper": 0.8647,
+      "reproduced": 0.8646753815886,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CADE post-F1",
+      "paper": 0.7762,
+      "reproduced": 0.77624556060504,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CADE AUROC",
+      "paper": 0.6935,
+      "reproduced": 0.6934901598266279,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CADE AUPR-OUT",
+      "paper": 0.0395,
+      "reproduced": 0.03951778995034148,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CADE recall",
+      "paper": 0.0104,
+      "reproduced": 0.010417229881950077,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CADE FRR",
+      "paper": 0.0535,
+      "reproduced": 0.05351864331878694,
+      "verdict": "PASS"
+    },
+    {
+      "label": "EFC pre-F1",
+      "paper": 0.6188,
+      "reproduced": 0.6187923342834424,
+      "verdict": "PASS"
+    },
+    {
+      "label": "EFC post-F1",
+      "paper": 0.6127,
+      "reproduced": 0.6127472661988612,
+      "verdict": "PASS"
+    },
+    {
+      "label": "EFC AUROC",
+      "paper": 0.5446,
+      "reproduced": 0.5445722073679986,
+      "verdict": "PASS"
+    },
+    {
+      "label": "EFC AUPR-OUT",
+      "paper": 0.0609,
+      "reproduced": 0.06091551225036536,
+      "verdict": "PASS"
+    },
+    {
+      "label": "EFC recall",
+      "paper": 0.391,
+      "reproduced": 0.39104262413264845,
+      "verdict": "PASS"
+    },
+    {
+      "label": "EFC FRR",
+      "paper": 0.0489,
+      "reproduced": 0.048857758382588524,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Abl random_groups AUPR",
+      "paper": 0.0618,
+      "reproduced": 0.06177518928241055,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Abl no_compact AUPR",
+      "paper": 0.2987,
+      "reproduced": 0.2987349027542544,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Abl no_proto_sep AUPR",
+      "paper": 0.5412,
+      "reproduced": 0.5411825509949633,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Abl no_group_swap AUPR",
+      "paper": 0.3891,
+      "reproduced": 0.389148774308127,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy A auroc",
+      "paper": 0.8617,
+      "reproduced": 0.8617187610922891,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy A aupr_out",
+      "paper": 0.5738,
+      "reproduced": 0.5737512742832378,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy A unknown_recall",
+      "paper": 0.5808,
+      "reproduced": 0.5807695773632513,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy A known_rejection_rate",
+      "paper": 0.0534,
+      "reproduced": 0.05343777274484892,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy A known_macro_f1_post_rejection",
+      "paper": 0.8543,
+      "reproduced": 0.8543090473468542,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy B auroc",
+      "paper": 0.8584,
+      "reproduced": 0.8584459097253367,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy B aupr_out",
+      "paper": 0.3597,
+      "reproduced": 0.3597379762254632,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy B unknown_recall",
+      "paper": 0.5865,
+      "reproduced": 0.5865008560872308,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy B known_rejection_rate",
+      "paper": 0.0497,
+      "reproduced": 0.049670883279014526,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy B known_macro_f1_post_rejection",
+      "paper": 0.8878,
+      "reproduced": 0.8877965026897287,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy C auroc",
+      "paper": 0.8797,
+      "reproduced": 0.8796955106096382,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy C aupr_out",
+      "paper": 0.5441,
+      "reproduced": 0.5440509190616349,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy C unknown_recall",
+      "paper": 0.7305,
+      "reproduced": 0.730521762638551,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy C known_rejection_rate",
+      "paper": 0.0496,
+      "reproduced": 0.04963553002264818,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy C known_macro_f1_post_rejection",
+      "paper": 0.897,
+      "reproduced": 0.8969577426541921,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy D auroc",
+      "paper": 0.837,
+      "reproduced": 0.8370321683501313,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy D aupr_out",
+      "paper": 0.4189,
+      "reproduced": 0.41890819187992945,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy D unknown_recall",
+      "paper": 0.4011,
+      "reproduced": 0.40108137334414706,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy D known_rejection_rate",
+      "paper": 0.0497,
+      "reproduced": 0.04971772634369994,
+      "verdict": "PASS"
+    },
+    {
+      "label": "Strategy D known_macro_f1_post_rejection",
+      "paper": 0.8996,
+      "reproduced": 0.8995527423304971,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CICIDS2017 R0 AUROC",
+      "paper": 0.5039,
+      "reproduced": 0.5038515892718979,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CICIDS2017 R1B benign AUROC",
+      "paper": 0.6912,
+      "reproduced": 0.6912318216611568,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CICIDS2017 R1B all-known AUROC",
+      "paper": 0.6298,
+      "reproduced": 0.629764039123649,
+      "verdict": "PASS"
+    },
+    {
+      "label": "CICIDS2017 R1 AUROC",
+      "paper": 0.6817,
+      "reproduced": 0.6816550679352293,
+      "verdict": "PASS"
+    },
+    {
+      "label": "InSDN R0 AUROC",
+      "paper": 0.5005,
+      "reproduced": 0.5004741119634412,
+      "verdict": "PASS"
+    },
+    {
+      "label": "InSDN R1B benign AUROC",
+      "paper": 0.7939,
+      "reproduced": 0.7938939759110277,
+      "verdict": "PASS"
+    },
+    {
+      "label": "InSDN R1B all-known AUROC",
+      "paper": 0.6239,
+      "reproduced": 0.6239055347917181,
+      "verdict": "PASS"
+    },
+    {
+      "label": "InSDN R2 AUROC",
+      "paper": 0.7879,
+      "reproduced": 0.7879474148504612,
+      "verdict": "PASS"
+    }
+  ]
+}
