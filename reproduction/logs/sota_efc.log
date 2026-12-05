@@ -1,0 +1,18 @@
+[equiv-check on cuda] max_abs_diff site=0.000e+00, pair=0.000e+00, energy=8.185e-12
+冻结完成后物化固定测试时间箱，使用已冻结的训练预处理器。
+  [read] Friday-02-03-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-16-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-23-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 2,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 3,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 4,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 5,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 6,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 7,000,000 rows
+  [read] Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+known_test=2262875 unknown_test=55485
+DONE acc=0.9424 f1=0.6188 auroc=0.5446 aupr=0.0609 det=0.3910

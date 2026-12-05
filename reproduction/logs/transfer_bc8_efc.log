@@ -1,0 +1,12 @@
+BC8-EFC output -> /root/autodl-tmp/PGE-ProtoNet/FX1/repro_results/transfer
+BC8 EFC running on cuda
+[equiv-check on cuda] max_abs_diff site=0.000e+00, pair=0.000e+00, energy=8.185e-12
+
+=== PART A: InSDN (EFC) ===
+InSDN split verified 100% identical to bc8_metrics.json
+PART A InSDN done.
+
+=== PART B: CICIDS2017 (EFC) ===
+CICIDS2017 split verified 100% identical to bc8_metrics.json
+PART B CICIDS2017 done.
+BC8 EFC DONE in 994.5s! Standalone -> /root/autodl-tmp/PGE-ProtoNet/FX1/repro_results/transfer/bc8_efc_metrics.json, Merged -> /root/autodl-tmp/PGE-ProtoNet/FX1/repro_results/transfer/bc8_metrics.json

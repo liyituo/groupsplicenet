@@ -1,0 +1,18 @@
+冻结完成后物化固定测试时间箱，使用已冻结的训练预处理器。
+  [read] Friday-02-03-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-16-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-23-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 2,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 3,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 4,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 5,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 6,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 7,000,000 rows
+  [read] Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+unknown_test=55485 masks=198
+numeric leaves compared=29 mismatches=0
+REPLAY EXACT

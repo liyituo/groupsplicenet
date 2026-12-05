@@ -1,0 +1,17 @@
+2026-12-05 13:17:31 | INFO     | 冻结完成后物化固定测试时间箱，使用已冻结的训练预处理器。
+  [read] Friday-02-03-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-16-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-23-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 2,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 3,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 4,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 5,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 6,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 7,000,000 rows
+  [read] Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+open-set evaluate known_test=2259024 unknown_test=47374
+2026-12-05 13:36:05 | INFO     | 评测完成 standardized_auroc=0.8576

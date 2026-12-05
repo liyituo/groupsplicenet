@@ -1,0 +1,11 @@
+2026-12-05 13:47:12 | INFO     | 发现 8 个 2017 CSV
+2026-12-05 13:47:23 | INFO     | Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv 保留 225745 行，缺失字段 ['Protocol']
+2026-12-05 13:47:34 | INFO     | Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv 保留 286467 行，缺失字段 ['Protocol']
+2026-12-05 13:47:43 | INFO     | Friday-WorkingHours-Morning.pcap_ISCX.csv 保留 191033 行，缺失字段 ['Protocol']
+2026-12-05 13:48:07 | INFO     | Monday-WorkingHours.pcap_ISCX.csv 保留 529918 行，缺失字段 ['Protocol']
+2026-12-05 13:48:19 | INFO     | Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv 保留 288602 行，缺失字段 ['Protocol']
+2026-12-05 13:48:26 | INFO     | Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv 保留 170366 行，缺失字段 ['Protocol']
+2026-12-05 13:48:48 | INFO     | Tuesday-WorkingHours.pcap_ISCX.csv 保留 445909 行，缺失字段 ['Protocol']
+2026-12-05 13:49:19 | INFO     | Wednesday-workingHours.pcap_ISCX.csv 保留 692703 行，缺失字段 ['Protocol']
+2026-12-05 13:49:33 | INFO     | 2017 留出测试 known_test=399464 protocol_unknown=4161 excluded=164758 group_type=source_file_plus_record_order_block_proxy
+2026-12-05 13:51:35 | INFO     | 完成 GSN acc=0.8159 f1_present=0.2489 auroc=0.503850400163472  DeepkNN auroc=0.485993753860406

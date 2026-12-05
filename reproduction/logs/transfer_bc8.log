@@ -1,0 +1,8 @@
+BC8 output -> /root/autodl-tmp/PGE-ProtoNet/FX1/repro_results/transfer
+BC8 running on cuda
+
+=== PART A: InSDN ===
+PART A InSDN done.
+
+=== PART B: CICIDS2017 (LW8 exact split) ===
+BC8 DONE! Saved to /root/autodl-tmp/PGE-ProtoNet/FX1/repro_results/transfer/bc8_metrics.json

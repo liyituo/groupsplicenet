@@ -1,0 +1,37 @@
+Reading the known validation time bins using the LW4 freeze bundle
+  [read] Friday-02-03-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-16-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-23-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 2,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 3,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 4,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 5,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 6,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 7,000,000 rows
+  [read] Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+Scoring 2,275,491 known validation rows
+All three rules frozen on known validation rows. Reading the original test split
+冻结完成后物化固定测试时间箱，使用已冻结的训练预处理器。
+  [read] Friday-02-03-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-16-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-23-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 2,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 3,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 4,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 5,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 6,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 7,000,000 rows
+  [read] Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+Scoring 2,262,875 known and 55,485 unknown rows
+A: macro unknown recall=0.2526, known rejection=0.0534, AUPR-OUT=0.5738
+B: macro unknown recall=0.2580, known rejection=0.0497, AUPR-OUT=0.3597
+C: macro unknown recall=0.3780, known rejection=0.0496, AUPR-OUT=0.5441
+Saved /root/autodl-tmp/PGE-ProtoNet/FX1/repro_results/calibration/seed_42_audit/metrics.json

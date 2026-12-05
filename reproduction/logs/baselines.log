@@ -1,0 +1,25 @@
+2026-12-05 13:18:02 等待主模型结束后再读取测试集，避免主模型及基线同时物化测试数据
+2026-12-05 13:18:02 主模型与基线的时间箱计划、训练预处理及主阈值核对通过
+冻结完成后物化固定测试时间箱，使用已冻结的训练预处理器。
+  [read] Friday-02-03-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-16-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-23-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 2,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 3,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 4,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 5,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 6,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 7,000,000 rows
+  [read] Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+2026-12-05 13:27:35 测试集评分：已知=2262875 未知=55485
+2026-12-05 13:29:29 完成 Raw Mahalanobis: AUROC=0.50592 未知检出率=0.03316
+2026-12-05 13:29:32 完成 CE-MLP + MSP: AUROC=0.60834 未知检出率=0.01600
+2026-12-05 13:29:39 完成 CE-MLP + MaxLogit: AUROC=0.42384 未知检出率=0.03177
+2026-12-05 13:29:50 完成 CE-MLP + Energy: AUROC=0.42384 未知检出率=0.03177
+2026-12-05 13:30:02 完成 CE-MLP + Mahalanobis: AUROC=0.58566 未知检出率=0.03336
+2026-12-05 13:30:10 完成 CE-MLP + Deep kNN: AUROC=0.86095 未知检出率=0.41507
+2026-12-05 13:30:10 六项基线与逐类指标已保存：/root/autodl-tmp/PGE-ProtoNet/FX1/repro_results/baselines/seed_42

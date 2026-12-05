@@ -1,0 +1,4 @@
+# The root .gitignore excludes *.log and *.csv for the main code tree.
+# Run logs and per-class CSVs here are reproduction evidence, so re-include them.
+!*.log
+!*.csv

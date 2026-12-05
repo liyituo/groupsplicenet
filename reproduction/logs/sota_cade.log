@@ -1,0 +1,23 @@
+冻结完成后物化固定测试时间箱，使用已冻结的训练预处理器。
+  [read] Friday-02-03-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-16-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Friday-23-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 2,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 3,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 4,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 5,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 6,000,000 rows
+  [read] Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv: 7,000,000 rows
+  [read] Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+  [read] Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv: 1,000,000 rows
+known_test=2262875 unknown_test=55485
+/root/autodl-tmp/PGE-ProtoNet/FX1/groupsplicenet/experiments/sota/cade/train_cade_lw4_strict.py:517: RuntimeWarning: invalid value encountered in divide
+  f1_arr = np.where(denom > 0, 2.0 * prec * rec / denom, 0.0)
+
+=== Module 4: Running CADE Distance-Based Drift Explanation (distance_mm1) ===
+Explanation done on n=198: orig_dist=0.094 -> pert_dist=0.038, imp_feas=8.85, success_ratio=71.72%
+{"known_macro_f1_pre_rejection": 0.8646753815886, "known_macro_f1_post_rejection": 0.77624556060504}
+overall: {"available": true, "n_known": 2262875, "n_unknown": 55485, "auroc": 0.6934901598266279, "aupr_unknown": 0.03951778995034148, "known_rejection_rate": 0.05351864331878694, "unknown_detection_rate": 0.010417229881950077, "threshold": 6.79464610885634, "score_direction": "higher_is_more_unknown"}
