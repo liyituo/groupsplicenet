@@ -57,7 +57,8 @@ groupsplicenet/
 ├── environment.json             # Exact server Python / PyTorch / NumPy / scikit-learn environment snapshot
 ├── MANIFEST.json                # Complete SHA-256 manifest for weights, splits, results, and release assets
 ├── requirements.txt
-├── LICENSE
+├── CITATION.cff                 # GitHub native citation metadata (BibTeX / APA)
+├── LICENSE                      # Creative Commons Attribution 4.0 International (CC BY 4.0)
 └── THIRD_PARTY_LICENSES.md
 ```
 
@@ -171,6 +172,22 @@ Exact split fingerprints for strict 30 s time-bin partitioning (`group-splice-ti
 
 ---
 
+## Citation
+
+If you use the GroupSpliceNet code, pretrained weights, split fingerprints, or evaluation scripts in your research or applications, **attribution and citation are required under the CC BY 4.0 license**（使用本仓库代码、预训练权重或数据集划分指纹时，须按 CC BY 4.0 协议要求署名并引用本论文）:
+
+```bibtex
+@article{li2026groupsplicenet,
+  title   = {GroupSpliceNet: A Semantically Decoupled Prototypical Network for Open-Set Network Intrusion Detection},
+  author  = {Li, Yitao and Gui, Chun and Huang, Bingxi and Mo, Guangliang and Gan, Yuhan and Jia, Tianhao},
+  journal = {Computers \& Security (Preprint)},
+  year    = {2026},
+  url     = {https://github.com/liyituo/groupsplicenet}
+}
+```
+
+---
+
 ## License & Third-Party Notices
 
-Original GroupSpliceNet code in this repository is released under the **MIT License** (see [`LICENSE`](LICENSE)). Third-party SOTA baseline implementations (`RPM-Net`, `CADE`, `EFC`) remain under their respective upstream licenses; see [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md).
+Original GroupSpliceNet code, pretrained weights, split fingerprints, and documentation in this repository are licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)** (see [`LICENSE`](LICENSE)). Under this license, any use, redistribution, or adaptation in academic publications, technical reports, or derivative software **must provide appropriate attribution and cite this paper** (see [Citation](#citation) and [`CITATION.cff`](CITATION.cff)). Third-party SOTA baseline implementations (`RPM-Net`, `CADE`, `EFC`) remain under their respective upstream licenses; see [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md).

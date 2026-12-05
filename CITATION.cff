@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: "GroupSpliceNet: A Semantically Decoupled Prototypical Network for Open-Set Network Intrusion Detection"
+message: "If you use this software, pretrained weights, or dataset split fingerprints in your research or applications, please cite this work as required by the CC BY 4.0 license."
+type: software
+authors:
+  - family-names: Li
+    given-names: Yitao
+    affiliation: "School of Artificial Intelligence, Northwest Minzu University; China Ethnic Information Research Institute"
+  - family-names: Gui
+    given-names: Chun
+    email: guich13@lzu.edu.cn
+    affiliation: "School of Artificial Intelligence, Northwest Minzu University; China Ethnic Information Research Institute"
+  - family-names: Huang
+    given-names: Bingxi
+    affiliation: "School of Mathematics and Computer Science, Northwest Minzu University"
+  - family-names: Mo
+    given-names: Guangliang
+    affiliation: "School of Artificial Intelligence, Northwest Minzu University; China Ethnic Information Research Institute"
+  - family-names: Gan
+    given-names: Yuhan
+    affiliation: "School of Mathematics and Computer Science, Northwest Minzu University"
+  - family-names: Jia
+    given-names: Tianhao
+    affiliation: "School of Artificial Intelligence, Northwest Minzu University; China Ethnic Information Research Institute"
+repository-code: "https://github.com/liyituo/groupsplicenet"
+url: "https://github.com/liyituo/groupsplicenet"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - network intrusion detection
+  - open-set recognition
+  - semantic feature grouping
+  - prototype learning
+  - explainable intrusion detection
+preferred-citation:
+  type: article
+  title: "GroupSpliceNet: A Semantically Decoupled Prototypical Network for Open-Set Network Intrusion Detection"
+  authors:
+    - family-names: Li
+      given-names: Yitao
+    - family-names: Gui
+      given-names: Chun
+    - family-names: Huang
+      given-names: Bingxi
+    - family-names: Mo
+      given-names: Guangliang
+    - family-names: Gan
+      given-names: Yuhan
+    - family-names: Jia
+      given-names: Tianhao
+  year: 2026
+  journal: "Computers & Security (Preprint)"
+  url: "https://github.com/liyituo/groupsplicenet"
