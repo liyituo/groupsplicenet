@@ -3,7 +3,7 @@
 Preserves all four CADE modules without omission:
   1. Target Classifier (MLPClassifier: [71, 30, 8], Dropout=0.2, Adam lr=1e-3, bs=256, 30 epochs)
   2. Contrastive Autoencoder (Symmetric AE [71, 64, 32, 16, 8], contrastive + MSE loss,
-     similar_ratio=0.25, margin=10.0, lambda_1=0.1, lr=1e-4, bs=512, 50 epochs)
+     similar_ratio=0.25, margin=10.0, lambda_1=0.1, lr=1e-4, bs=512, 250 epochs)
   3. Centroid & MAD Drift Detector (class centroids, median distance, MAD=1.4826*median(|d-med|),
      anomaly score min_i |d(z, mu_i) - med_i| / mad_i, plus frozen LW4 P95 & CADE MAD=3.5 cutoffs)
   4. Distance-Based Drift Explanation (OptimizeExp with Concrete Gumbel mask * m1, ElasticNet,

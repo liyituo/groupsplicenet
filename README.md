@@ -16,6 +16,8 @@ GroupSpliceNet addresses three bottlenecks in open-set network intrusion detecti
 2. **Re-encoding-free cross-class single-group swap regularization**: constructs local cross-class perturbations at semantic-group granularity; exact cancellation of unreplaced groups under additive distances, host-prototype stop-gradient, and reuse of donor forward embeddings enforce local boundary repulsion without a second forward pass.
 3. **Reference-free non-parametric scale alignment and single-forward group-level attribution**: aligns per-group distances using class–group validation medians and IQRs, outputting unknown rejection decisions alongside exact linear per-group contribution shares $r_g(\mathbf{x}) = a_g(\mathbf{x}) / S_A(\mathbf{x})$ in a single forward pass—without external neighbor banks or post-hoc iterative search—while supporting training-free cross-domain recalibration under frozen weights.
 
+> **Implementation note on parameter count:** The **34,496 active inference parameters** reported in the paper correspond to `model.encoder` (31,424 parameters across the six group encoders) plus `model.prototypes` (3,072 parameters). For diagnostic comparison only, the `GroupSpliceNet` class also retains an optional auxiliary `model.predictor` (`GroupConditionalPredictor`, 50,048 parameters) that is disabled by default (`lambda_fit=0.0`, `train_conditional_probe=False`, zero-weighted in all released checkpoints) and does not participate in closed-set classification, primary open-set scoring (`unknown_score`), or group-level attribution.
+
 ---
 
 ## Repository Structure
@@ -148,8 +150,8 @@ Exact split fingerprints for strict 30 s time-bin partitioning (`group-splice-ti
 
 ### Cross-Dataset Transfer & Training-Free Recalibration (Frozen Source Weights)
 
-- **CSE-CIC-IDS2018 → CICIDS2017** (missing `Protocol`): Static zero-shot AUROC `0.5039` → Regime 1B benign-only `0.6912` (benign vs. unknown) / `0.6298` (all-known vs. unknown) → Regime 1 post-encoding calibration **`0.6817`** (FRR `4.54%`).
-- **CSE-CIC-IDS2018 → InSDN** (full 71 features, no target attack sub-labels): Static zero-shot AUROC `0.5005` → Regime 1B benign-only `0.7939` (benign vs. unknown) → Regime 2 self-routed recalibration **`0.7879`** (macro AUROC `0.8052`, recall `24.94%`, FRR `3.95%`).
+- **CSE-CIC-IDS2018 → CICIDS2017** (missing `Protocol`): Static zero-shot AUROC `0.5039` → Regime 1B benign-only `0.6912` (benign vs. unknown) / `0.6298` (all-known vs. unknown) → Regime 1 feature-space scale calibration **`0.6817`** (FRR `4.54%`).
+- **CSE-CIC-IDS2018 → InSDN** (full 71 features, no target attack sub-labels): Static zero-shot AUROC `0.5005` → Regime 1B benign-only `0.7939` (benign vs. unknown) → Regime 2 self-assigned recalibration **`0.7879`** (macro AUROC `0.8052`, recall `24.94%`, FRR `3.95%`).
 
 ---
 

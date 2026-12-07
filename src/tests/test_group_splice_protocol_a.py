@@ -230,7 +230,7 @@ def test_synthetic_training_freezes_before_test_and_reloads(tmp_path: Path, monk
         threshold_quantile=0.95, data_dir=config.data_dir, output_dir=output, dataset="CICIDS2018",
         protocol="A", rotation=0, split_strategy="group", group_key="time", group_time_bin_seconds=30,
         include_destination_port=False, allow_missing_groups=False, no_log1p=False,
-        eval_known_cap=0, eval_unknown_cap=0,
+        eval_known_cap=0, eval_unknown_cap=0, resume=False,
     )
     original_materialize = StrictTimeDataModule.materialize_test_splits
     calls = []
