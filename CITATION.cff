@@ -4,7 +4,7 @@ message: "If you use this software, pretrained weights, or dataset split fingerp
 type: software
 authors:
   - family-names: Li
-    given-names: Yitao
+    given-names: Yituo
     affiliation: "School of Artificial Intelligence, Northwest Minzu University; China Ethnic Information Research Institute"
   - family-names: Gui
     given-names: Chun
@@ -38,7 +38,7 @@ preferred-citation:
   title: "GroupSpliceNet: A Semantically Decoupled Prototypical Network for Open-Set Network Intrusion Detection"
   authors:
     - family-names: Li
-      given-names: Yitao
+      given-names: Yituo
     - family-names: Gui
       given-names: Chun
     - family-names: Huang

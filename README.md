@@ -174,7 +174,7 @@ If you use the GroupSpliceNet code, pretrained weights, split fingerprints, or e
 ```bibtex
 @article{li2026groupsplicenet,
   title   = {GroupSpliceNet: A Semantically Decoupled Prototypical Network for Open-Set Network Intrusion Detection},
-  author  = {Li, Yitao and Gui, Chun and Huang, Bingxi and Mo, Guangliang and Gan, Yuhan and Jia, Tianhao},
+  author  = {Li, Yituo and Gui, Chun and Huang, Bingxi and Mo, Guangliang and Gan, Yuhan and Jia, Tianhao},
   journal = {Computers \& Security (Preprint)},
   year    = {2026},
   url     = {https://github.com/liyituo/groupsplicenet}
